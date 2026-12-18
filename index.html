@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111827">
+<title>IELTS Progress Dashboard</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#141c30;--panel2:#1b2740;--text:#edf2ff;--muted:#9aa8c2;--line:#2a3854;--accent:#8b9cff;--good:#56d6a0}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(140deg,#0b1020,#111b31);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:980px;margin:auto;padding:28px 18px 60px}header{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:24px}
+h1{font-size:clamp(27px,5vw,40px);line-height:1.1;margin:0 0 8px}h2{font-size:20px;margin:0 0 14px}p{margin:6px 0;color:var(--muted)}
+.pill{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--good);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:rgba(20,28,48,.94);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:16px;box-shadow:0 12px 30px #0002}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.stat{background:var(--panel2);padding:13px;border-radius:13px}.stat b{display:block;font-size:23px}.stat span{color:var(--muted);font-size:12px}
+label{display:block;font-weight:600;margin:12px 0 5px}input,textarea,select{width:100%;border:1px solid var(--line);border-radius:10px;background:#0d1528;color:var(--text);padding:11px;font:inherit}
+textarea{min-height:76px;resize:vertical}.check{display:flex;align-items:flex-start;gap:10px;margin:10px 0;color:var(--text);font-weight:400}.check input{width:18px;height:18px;margin-top:4px;accent-color:var(--accent)}
+button{border:0;border-radius:10px;background:var(--accent);color:#10172a;font-weight:700;padding:10px 14px;font:inherit;cursor:pointer;margin:6px 6px 0 0}
+button.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--line)}
+.actions{display:flex;gap:8px;flex-wrap:wrap}.progress{height:10px;background:#26334d;border-radius:99px;overflow:hidden;margin:10px 0}.progress div{height:100%;background:linear-gradient(90deg,#8294ff,#56d6a0);width:0}
+small{color:var(--muted)}.notice{border-left:3px solid var(--accent);padding:9px 12px;background:#192440;border-radius:7px;color:#cbd6f2;margin-top:12px}
+footer{color:var(--muted);font-size:13px;margin-top:20px}
+@media(max-width:500px){.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:span 2}}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div><h1>IELTS Progress</h1><p>Your personal study dashboard · Target: Band 8.5</p></div>
+ <div class="pill" id="saveState" role="status">● Saving automatically</div>
+</header>
+<section class="card">
+ <h2>Today's progress</h2>
+ <label for="studyDate">Study date</label><input id="studyDate" type="date">
+ <div class="stats">
+  <div class="stat"><b id="doneCount">0/7</b><span>Tasks completed today</span></div>
+  <div class="stat"><b id="percent">0%</b><span>Daily completion</span></div>
+  <div class="stat"><b id="daysCount">0</b><span>Days with saved work</span></div>
+ </div>
+ <div class="progress"><div id="bar"></div></div>
+ <div id="tasks"></div>
+ <div class="notice">Your changes are saved automatically in this browser. You can close the tab and return later on the same device and browser.</div>
+</section>
+<div class="grid">
+ <section class="card">
+  <h2>Reading</h2>
+  <label for="readingType">Question type studied</label><input id="readingType" placeholder="e.g. True / False / Not Given">
+  <label for="readingScore">Practice score</label><input id="readingScore" placeholder="e.g. 8/10">
+  <label for="readingErrors">Mistakes and lessons</label><textarea id="readingErrors" placeholder="What did you get wrong and why?"></textarea>
+ </section>
+ <section class="card">
+  <h2>Writing Task 1</h2>
+  <label for="task1Type">Visual type</label><input id="task1Type" placeholder="e.g. Line graph">
+  <label for="task1Words">Word count</label><input id="task1Words" type="number" min="0" placeholder="e.g. 165">
+  <label for="task1Feedback">Feedback / improvements</label><textarea id="task1Feedback"></textarea>
+ </section>
+ <section class="card">
+  <h2>Writing Task 2</h2>
+  <label for="task2Type">Essay type</label><input id="task2Type" placeholder="e.g. Discuss both views">
+  <label for="task2Words">Word count</label><input id="task2Words" type="number" min="0" placeholder="e.g. 270">
+  <label for="task2Feedback">Feedback / improvements</label><textarea id="task2Feedback"></textarea>
+ </section>
+ <section class="card">
+  <h2>Listening</h2>
+  <label for="listeningScore">Correct answers (out of 40)</label><input id="listeningScore" type="number" min="0" max="40" placeholder="e.g. 26">
+  <label for="listeningBand">Band estimate (if your test gives one)</label><input id="listeningBand" placeholder="e.g. 6.0">
+  <label for="listeningErrors">Hardest section / error patterns</label><textarea id="listeningErrors"></textarea>
+ </section>
+ <section class="card">
+  <h2>Speaking</h2>
+  <label for="speakingPractice">Questions / topic practised</label><textarea id="speakingPractice"></textarea>
+  <label for="speakingFeedback">Fluency, vocabulary, grammar, pronunciation notes</label><textarea id="speakingFeedback"></textarea>
+ </section>
+ <section class="card">
+  <h2>Vocabulary — 3 words</h2>
+  <label for="word1">Word 1</label><input id="word1">
+  <label for="word2">Word 2</label><input id="word2">
+  <label for="word3">Word 3</label><input id="word3">
+  <label for="vocabSentences">Your example sentences</label><textarea id="vocabSentences"></textarea>
+ </section>
+</div>
+<section class="card">
+ <h2>Daily reflection</h2>
+ <label for="lesson">Most important thing learned today</label><textarea id="lesson"></textarea>
+ <label for="tomorrow">Tomorrow's priority</label><textarea id="tomorrow"></textarea>
+ <div class="actions">
+  <button id="exportBtn" type="button">Export backup</button>
+  <button id="importBtn" class="secondary" type="button">Import backup</button>
+  <input id="importFile" type="file" accept="application/json,.json" hidden>
+  <button id="clearDay" class="secondary" type="button">Clear this day's entries</button>
+ </div>
+ <small>Export a backup occasionally, especially before changing devices or clearing browser data.</small>
+</section>
+<footer>Progress is stored locally on this device. This version does not sync between different devices or browsers.</footer>
+</main>
+<script>
+(() => {
+ const KEY='ielts-progress-v1';
+ const taskNames=['Reading practice and error review','Writing Task 1 (150+ words)','Writing Task 2 (250+ words)','Listening practice and score','Speaking practice','Learn exactly 3 vocabulary words','Daily reflection'];
+ const fields=['readingType','readingScore','readingErrors','task1Type','task1Words','task1Feedback','task2Type','task2Words','task2Feedback','listeningScore','listeningBand','listeningErrors','speakingPractice','speakingFeedback','word1','word2','word3','vocabSentences','lesson','tomorrow'];
+ const $=id=>document.getElementById(id);
+ let data={days:{},checks:{}};
+ try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved&&saved.days)data=saved;}catch(e){}
+ const today=()=>new Date().toLocaleDateString('en-CA');
+ $('studyDate').value=today();
+ const current=()=> $('studyDate').value || today();
+ const ensure=()=>{const d=current();if(!data.days[d])data.days[d]={};if(!data.checks[d])data.checks[d]=Array(taskNames.length).fill(false);return d;};
+ const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(data));$('saveState').textContent='● Saved';}catch(e){$('saveState').textContent='Save unavailable — export a backup';}};
+ const renderTasks=()=>{
+  const d=ensure();$('tasks').innerHTML='';
+  taskNames.forEach((name,i)=>{const label=document.createElement('label');label.className='check';const input=document.createElement('input');input.type='checkbox';input.checked=!!data.checks[d][i];input.addEventListener('change',()=>{data.checks[d][i]=input.checked;save();renderStats();});const span=document.createElement('span');span.textContent=name;label.append(input,span);$('tasks').append(label);});
+  renderStats();
+ };
+ const renderStats=()=>{
+  const d=ensure(),done=data.checks[d].filter(Boolean).length,pct=Math.round(done/taskNames.length*100);
+  $('doneCount').textContent=done+'/'+taskNames.length;$('percent').textContent=pct+'%';$('bar').style.width=pct+'%';
+  $('daysCount').textContent=Object.keys(data.days).filter(k=>Object.values(data.days[k]||{}).some(v=>String(v).trim())).length;
+ };
+ const load=()=>{
+  const d=ensure(),entry=data.days[d]||{};
+  fields.forEach(id=>$(id).value=entry[id]??'');
+  renderTasks();save();
+ };
+ fields.forEach(id=>$(id).addEventListener('input',()=>{const d=ensure();data.days[d][id]=$(id).value;save();renderStats();}));
+ $('studyDate').addEventListener('change',load);
+ $('exportBtn').addEventListener('click',()=>{const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='ielts-progress-backup.json';a.click();URL.revokeObjectURL(url);});
+ $('importBtn').addEventListener('click',()=>$('importFile').click());
+ $('importFile').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{const imported=JSON.parse(await file.text());if(!imported.days||!imported.checks)throw new Error();data=imported;save();load();alert('Progress backup imported.');}catch(err){alert('That file is not a valid IELTS progress backup.');}e.target.value='';});
+ $('clearDay').addEventListener('click',()=>{if(!confirm('Clear all entries for '+current()+'? This cannot be undone unless you exported a backup.'))return;data.days[current()]={};data.checks[current()]=Array(taskNames.length).fill(false);save();load();});
+ load();
+})();
+</script>
+</body>
+</html>
