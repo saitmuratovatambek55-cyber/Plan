@@ -2,6 +2,14 @@
 
 **Goal:** work towards an overall IELTS Academic Band 8.5 in approximately 2–3 months. This is an ambitious target, not a guaranteed result. Progress will depend on consistent practice, feedback, and full-length mock-test performance.
 
+## Open your progress dashboard
+
+**[Open the IELTS Progress Dashboard](index.html)**
+
+The dashboard saves entries and daily checkboxes automatically in your browser's local storage. Closing the tab or browser will not normally erase them, and your progress will appear when you reopen the dashboard in the same browser on the same device.
+
+**Important limitation:** this first version stores progress on the device, not in a cloud account. It does not automatically sync to another device or browser, and clearing browser/site data can erase it. Use **Export backup** in the dashboard regularly. You can later use **Import backup** to restore that file. For automatic cross-device syncing, the project would need user accounts and a cloud database.
+
 ## Starting point (provisional)
 These are planning estimates from the initial discussion, not official IELTS scores:
 - Listening: 5.0–5.5 (self-reported)
