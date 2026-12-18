@@ -2,6 +2,10 @@
 
 **Goal:** work towards an overall IELTS Academic Band 8.5 in approximately 2–3 months. This is an ambitious target, not a guaranteed result. Progress will depend on consistent practice, feedback, and full-length mock-test performance.
 
+## 70-day daily schedule
+
+**[Open the complete Day 1–70 study plan](daily-plan.md)** — each day has specific Reading, Task 1, Task 2, Listening, Speaking, and vocabulary work.
+
 ## Open your progress dashboard
 
 **[Open the IELTS Progress Dashboard](index.html)**
