@@ -41,7 +41,7 @@ footer{color:var(--muted);font-size:13px;margin-top:20px}
  </div>
  <div class="progress"><div id="bar"></div></div>
  <div id="tasks"></div>
- <div class="notice">Your changes are saved automatically in this browser. You can close the tab and return later on the same device and browser.</div>
+ <div class="notice">Your progress saves on this device and, once connected, syncs to your Supabase cloud database.</div>
 </section>
 <div class="grid">
  <section class="card">
@@ -93,21 +93,69 @@ footer{color:var(--muted);font-size:13px;margin-top:20px}
  </div>
  <small>Export a backup occasionally, especially before changing devices or clearing browser data.</small>
 </section>
-<footer>Progress is stored locally on this device. This version does not sync between different devices or browsers.</footer>
+<footer>Progress is saved locally and syncs to your private cloud database when connected. Keep using Export backup as an extra safety copy.</footer>
 </main>
 <script>
 (() => {
  const KEY='ielts-progress-v1';
+ // Add your Supabase Project URL and Publishable key here after deployment.
+ // Never put a Supabase Secret key or your private PIN in this file.
+ const SUPABASE_URL='PASTE_SUPABASE_PROJECT_URL_HERE';
+ const SUPABASE_PUBLISHABLE_KEY='PASTE_SUPABASE_PUBLISHABLE_KEY_HERE';
+ const FUNCTION_NAME='ielts-sync';
+ const PIN_SESSION_KEY='ielts-tracker-pin';
  const taskNames=['Reading practice and error review','Writing Task 1 (150+ words)','Writing Task 2 (250+ words)','Listening practice and score','Speaking practice','Learn exactly 3 vocabulary words','Daily reflection'];
  const fields=['readingType','readingScore','readingErrors','task1Type','task1Words','task1Feedback','task2Type','task2Words','task2Feedback','listeningScore','listeningBand','listeningErrors','speakingPractice','speakingFeedback','word1','word2','word3','vocabSentences','lesson','tomorrow'];
  const $=id=>document.getElementById(id);
+ const validData=value=>!!value&&typeof value==='object'&&!Array.isArray(value)&&value.days&&typeof value.days==='object'&&value.checks&&typeof value.checks==='object';
  let data={days:{},checks:{}};
- try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved&&saved.days)data=saved;}catch(e){}
- const today=()=>new Date().toLocaleDateString('en-CA');
+ let pin=sessionStorage.getItem(PIN_SESSION_KEY)||'';
+ let cloudReady=SUPABASE_URL.startsWith('https://')&&!SUPABASE_URL.includes('PASTE_')&&SUPABASE_PUBLISHABLE_KEY.length>10&&!SUPABASE_PUBLISHABLE_KEY.includes('PASTE_');
+ let cloudBusy=false, cloudTimer=null, lastCloudError='';
+ try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');if(validData(saved))data=saved;}catch(e){}
+ const today=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');};
  $('studyDate').value=today();
  const current=()=> $('studyDate').value || today();
- const ensure=()=>{const d=current();if(!data.days[d])data.days[d]={};if(!data.checks[d])data.checks[d]=Array(taskNames.length).fill(false);return d;};
- const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(data));$('saveState').textContent='● Saved';}catch(e){$('saveState').textContent='Save unavailable — export a backup';}};
+ const ensure=()=>{const d=current();if(!data.days[d]||typeof data.days[d]!=='object')data.days[d]={};if(!Array.isArray(data.checks[d]))data.checks[d]=Array(taskNames.length).fill(false);return d;};
+ const localSave=()=>{try{localStorage.setItem(KEY,JSON.stringify(data));return true;}catch(e){$('saveState').textContent='Local save unavailable — export a backup';return false;}};
+ const setStatus=message=>{$('saveState').textContent='● '+message;};
+ const mergeRemote=(remote,local)=>{
+  const merged={days:{},checks:{}};
+  const dates=new Set([...Object.keys(remote.days||{}),...Object.keys(local.days||{}),...Object.keys(remote.checks||{}),...Object.keys(local.checks||{})]);
+  for(const date of dates){
+   // Cloud is the source of truth for existing values; local-only values are retained.
+   merged.days[date]={...(local.days?.[date]||{}),...(remote.days?.[date]||{})};
+   const rc=remote.checks?.[date],lc=local.checks?.[date];
+   merged.checks[date]=Array.from({length:taskNames.length},(_,i)=>Array.isArray(rc)&&i<rc.length?!!rc[i]:!!(lc?.[i]));
+  }
+  return merged;
+ };
+ const cloudRequest=async(action)=>{
+  if(!cloudReady||!pin)throw new Error('Cloud connection is not configured or the access PIN is missing.');
+  const res=await fetch(SUPABASE_URL.replace(/\/$/,'')+'/functions/v1/'+FUNCTION_NAME,{
+   method:'POST',
+   headers:{'Content-Type':'application/json','apikey':SUPABASE_PUBLISHABLE_KEY,'x-ielts-pin':pin},
+   body:JSON.stringify(action==='load'?{action:'load'}:{action:'save',data})
+  });
+  let result={};try{result=await res.json();}catch(e){}
+  if(!res.ok)throw new Error(result.error||('Cloud request failed ('+res.status+').'));
+  return result;
+ };
+ const saveCloud=async()=>{
+  if(!cloudReady||!pin||cloudBusy)return;
+  cloudBusy=true;setStatus('Syncing…');
+  try{await cloudRequest('save');lastCloudError='';setStatus('Saved to cloud');}
+  catch(error){lastCloudError=error.message;setStatus('Cloud sync failed — local copy kept');console.error(error);}
+  finally{cloudBusy=false;}
+ };
+ const scheduleCloudSave=()=>{
+  if(!cloudReady||!pin)return;
+  clearTimeout(cloudTimer);cloudTimer=setTimeout(saveCloud,800);
+ };
+ const save=()=>{
+  const ok=localSave();
+  if(ok){setStatus(cloudReady&&pin?'Saved on this device · syncing…':'Saved on this device');scheduleCloudSave();}
+ };
  const renderTasks=()=>{
   const d=ensure();$('tasks').innerHTML='';
   taskNames.forEach((name,i)=>{const label=document.createElement('label');label.className='check';const input=document.createElement('input');input.type='checkbox';input.checked=!!data.checks[d][i];input.addEventListener('change',()=>{data.checks[d][i]=input.checked;save();renderStats();});const span=document.createElement('span');span.textContent=name;label.append(input,span);$('tasks').append(label);});
@@ -121,15 +169,41 @@ footer{color:var(--muted);font-size:13px;margin-top:20px}
  const load=()=>{
   const d=ensure(),entry=data.days[d]||{};
   fields.forEach(id=>$(id).value=entry[id]??'');
-  renderTasks();save();
+  renderTasks();
+ };
+ const connectCloud=async()=>{
+  if(!cloudReady){setStatus('Add Supabase URL and publishable key to connect');return;}
+  const entered=prompt('Enter your private IELTS tracker PIN. It will be kept only for this browser session.');
+  if(!entered){setStatus('Local save active · cloud not connected');return;}
+  pin=entered;sessionStorage.setItem(PIN_SESSION_KEY,pin);
+  setStatus('Connecting to cloud…');
+  try{
+   const localSnapshot=JSON.parse(JSON.stringify(data));
+   const remote=await cloudRequest('load');
+   if(!validData(remote.data))throw new Error('Cloud returned an unexpected data format.');
+   data=mergeRemote(remote.data,localSnapshot);
+   localSave();load();
+   await saveCloud();
+   setStatus('Cloud connected · progress synced');
+  }catch(error){
+   pin='';sessionStorage.removeItem(PIN_SESSION_KEY);
+   setStatus('Cloud connection failed · local copy kept');
+   alert('Could not connect to cloud: '+error.message+'\nYour progress on this device has been kept.');
+  }
  };
  fields.forEach(id=>$(id).addEventListener('input',()=>{const d=ensure();data.days[d][id]=$(id).value;save();renderStats();}));
  $('studyDate').addEventListener('change',load);
  $('exportBtn').addEventListener('click',()=>{const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='ielts-progress-backup.json';a.click();URL.revokeObjectURL(url);});
  $('importBtn').addEventListener('click',()=>$('importFile').click());
- $('importFile').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{const imported=JSON.parse(await file.text());if(!imported.days||!imported.checks)throw new Error();data=imported;save();load();alert('Progress backup imported.');}catch(err){alert('That file is not a valid IELTS progress backup.');}e.target.value='';});
+ $('importFile').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{const imported=JSON.parse(await file.text());if(!validData(imported))throw new Error();data=imported;save();load();alert('Progress backup imported.');}catch(err){alert('That file is not a valid IELTS progress backup.');}e.target.value='';});
  $('clearDay').addEventListener('click',()=>{if(!confirm('Clear all entries for '+current()+'? This cannot be undone unless you exported a backup.'))return;data.days[current()]={};data.checks[current()]=Array(taskNames.length).fill(false);save();load();});
  load();
+ if(cloudReady){
+  if(!pin)connectCloud();
+  else cloudRequest('load').then(remote=>{
+   if(validData(remote.data)){data=mergeRemote(remote.data,data);localSave();load();setStatus('Cloud progress loaded');}
+  }).catch(error=>{setStatus('Cloud unavailable · local copy kept');console.error(error);});
+ }else setStatus('Local save active · cloud setup pending');
 })();
 </script>
 </body>
