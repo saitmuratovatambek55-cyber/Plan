@@ -292,7 +292,6 @@ footer{color:var(--muted);font-size:13px;margin-top:20px}
  $('importFile').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{const imported=JSON.parse(await file.text());if(!validData(imported))throw new Error();data=imported;save();load();alert('Progress backup imported.');}catch(err){alert('That file is not a valid IELTS progress backup.');}e.target.value='';});
  $('clearDay').addEventListener('click',()=>{if(!confirm('Clear all entries for '+current()+'? This cannot be undone unless you exported a backup.'))return;data.days[current()]={};data.checks[current()]=Array(taskNames.length).fill(false);save();load();});
  load();
- loadDayPlan();
  if(cloudReady){
   if(!pin)connectCloud();
   else cloudRequest('load').then(remote=>{
