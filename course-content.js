@@ -1,4 +1,5 @@
-// Original structured practice content for all 70 study days.\nwindow.IELTS_COURSE = [
+// Original structured practice content for all 70 study days.
+window.IELTS_COURSE = [
   {
     "day": 1,
     "focus": {
@@ -6760,5 +6761,103 @@
         "example": "Write your own sentence using “implement” and the collocation “implement a policy”."
       }
     ]
+  },
+  {
+    "day": 70,
+    "focus": {
+      "reading": "Final review: complete a timed set in your weakest Reading question type and analyse every error.",
+      "task1": "Choose your weakest visual type and write a complete report in 20 minutes.",
+      "task2": "Write a new Task 2 essay in 40 minutes and check it against the IELTS criteria.",
+      "listeningSpeaking": "Complete a Listening review and a Speaking mock covering Parts 1, 2 and 3."
+    },
+    "reading": {
+      "title": "Final review passage — future city planning",
+      "passage": "A regional planning group has proposed a ten-year programme to improve public spaces. The proposal combines transport upgrades, tree planting and the renovation of older buildings. A pilot project in two districts received positive feedback, but planners say that the results cannot yet be applied to every area. They intend to publish a full evaluation after collecting another three years of data.",
+      "statements": [
+        {
+          "q": "The programme was followed by an increase in participation.",
+          "answer": "TRUE",
+          "why": "The passage directly says participation increased after the programme."
+        },
+        {
+          "q": "The researchers proved that the programme was the only cause of the increase.",
+          "answer": "FALSE",
+          "why": "The passage says other changes may also have influenced the result."
+        },
+        {
+          "q": "The report included data from every neighbourhood in the country.",
+          "answer": "NOT GIVEN",
+          "why": "The passage does not state how many neighbourhoods exist nationally."
+        }
+      ],
+      "strategy": "Find the exact sentence that proves or contradicts each statement. If the passage gives no information, choose NOT GIVEN. Do not use outside knowledge."
+    },
+    "task1": {
+      "type": "Your weakest visual type",
+      "data": "Choose one of the line graphs, bar charts, pie charts, tables, maps or processes from earlier days. Recreate the task without looking at your previous answer.",
+      "prompt": "Write a final report in 20 minutes. Compare it with your earlier version and identify three improvements.",
+      "checklist": [
+        "Clear paraphrased introduction.",
+        "Accurate overview with no unsupported detail.",
+        "Well-selected comparisons and data.",
+        "Correct grammar, units and word count."
+      ]
+    },
+    "task2": {
+      "type": "Final timed essay",
+      "prompt": "Some people believe that governments should prioritise long-term environmental projects, while others think immediate social problems deserve more attention. Discuss both views and give your opinion.",
+      "plan": "Plan for 5 minutes, write for 30–32 minutes, then proofread. Make your position clear and develop both sides fairly.",
+      "checklist": [
+        "Address both views and give your own opinion.",
+        "Develop each paragraph with explanation and an example.",
+        "Use precise vocabulary naturally.",
+        "Check grammar, cohesion and word count."
+      ]
+    },
+    "listening": {
+      "transcript": "The final review meeting will be held on Tuesday at 3:20 in the central library. Participants should bring their score records and one example of work they want feedback on. The summary report will be emailed by Friday afternoon.",
+      "questions": [
+        {
+          "q": "When is the review meeting?",
+          "answer": "Tuesday at 3:20"
+        },
+        {
+          "q": "What should participants bring?",
+          "answer": "Their score records and one example of work"
+        }
+      ],
+      "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer, then reveal and check."
+    },
+    "speaking": {
+      "part1": [
+        "What do you usually do to relax after studying?",
+        "Do you prefer learning alone or with other people? Why?"
+      ],
+      "part2": "Describe an important goal you have worked towards. Say what the goal is, when you started, what steps you took, and explain what you learned from the experience.",
+      "part3": [
+        "How can local communities encourage people to use public facilities?",
+        "Should governments spend more money on local services? Why?"
+      ]
+    },
+    "vocabulary": [
+      {
+        "word": "evaluate",
+        "meaning": "to judge the quality or value of something",
+        "collocation": "evaluate progress",
+        "example": "Write your own sentence using evaluate progress."
+      },
+      {
+        "word": "consistent",
+        "meaning": "happening in the same reliable way over time",
+        "collocation": "consistent performance",
+        "example": "Write your own sentence using consistent performance."
+      },
+      {
+        "word": "readiness",
+        "meaning": "the state of being prepared",
+        "collocation": "exam readiness",
+        "example": "Write your own sentence using exam readiness."
+      }
+    ]
   }
-];\n
+];
