@@ -29,6 +29,18 @@ footer{color:var(--muted);font-size:13px;margin-top:20px}
 .plan-item h3{font-size:14px;margin:0 0 7px;color:var(--good)}
 .plan-item p{color:var(--text);white-space:pre-wrap;margin:0}
 .plan-vocab{margin-top:12px;padding:12px;border:1px dashed var(--line);border-radius:12px}
+.lesson-content{margin-top:16px;display:grid;gap:12px}
+.lesson-section{background:#0e172a;border:1px solid var(--line);border-radius:13px;padding:15px}
+.lesson-section h3{margin:0 0 8px;font-size:17px;color:var(--good)}
+.lesson-section p{color:var(--text);white-space:pre-wrap}
+.lesson-section li{margin:6px 0;color:var(--text)}
+.lesson-section details{margin-top:10px;background:var(--panel2);padding:10px;border-radius:9px}
+.lesson-section summary{cursor:pointer;font-weight:700}
+.lesson-vocab{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:9px}
+.lesson-word{background:var(--panel2);border-radius:10px;padding:11px}
+.lesson-word b{color:var(--good)}
+.lesson-note{font-size:13px;color:var(--muted)}
+
 @media(max-width:500px){.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:span 2}}
 </style>
 </head>
@@ -50,6 +62,7 @@ footer{color:var(--muted);font-size:13px;margin-top:20px}
  </div>
  <div id="dayPlanContent" class="plan-grid"></div>
  <div class="plan-vocab"><strong>Today's 3 vocabulary words:</strong> <span id="dayPlanVocab">Loading…</span></div>
+ <div id="lessonContent" class="lesson-content"></div>
 </section>
 <section class="card">
  <h2>Today's progress</h2>
@@ -115,6 +128,7 @@ footer{color:var(--muted);font-size:13px;margin-top:20px}
 </section>
 <footer>Progress is saved locally and syncs to your private cloud database when connected. Keep using Export backup as an extra safety copy.</footer>
 </main>
+<script src="./course-content.js"></script>
 <script>
 (() => {
  const KEY='ielts-progress-v1';
@@ -124,52 +138,69 @@ footer{color:var(--muted);font-size:13px;margin-top:20px}
  const SUPABASE_PUBLISHABLE_KEY='sb_publishable_nDPzw7IQrmG8NrXZBJgs-Q_mID6VD2z';
  const FUNCTION_NAME='ielts-sync';
  const PIN_SESSION_KEY='ielts-tracker-pin';
+ const $=id=>document.getElementById(id);
  const taskNames=['Reading practice and error review','Writing Task 1 (150+ words)','Writing Task 2 (250+ words)','Listening practice and score','Speaking practice','Learn exactly 3 vocabulary words','Daily reflection'];
  const planDayKey='ielts-plan-selected-day';
- let dayPlans=[];
- const planFields=['Reading','Writing Task 1','Writing Task 2','Listening & Speaking'];
- let selectedPlanDay=Math.min(70,Math.max(1,Number(localStorage.getItem(planDayKey)||1)));
+ let dayPlans=Array.isArray(window.IELTS_COURSE)?window.IELTS_COURSE:[];
  const planSelect=$('planDaySelect');
+ let selectedPlanDay=Math.min(70,Math.max(1,Number(localStorage.getItem(planDayKey)||1)));
  for(let day=1;day<=70;day++){const option=document.createElement('option');option.value=String(day);option.textContent='Day '+day;planSelect.append(option);}
  planSelect.value=String(selectedPlanDay);
+ const addLessonSection=(heading,content)=>{
+  const section=document.createElement('section');section.className='lesson-section';
+  const title=document.createElement('h3');title.textContent=heading;section.append(title);
+  if(typeof content==='string'){const p=document.createElement('p');p.textContent=content;section.append(p);}
+  $('lessonContent').append(section);return section;
+ };
+ const addList=(parent,items)=>{
+  const ul=document.createElement('ul');
+  (items||[]).forEach(item=>{const li=document.createElement('li');li.textContent=item;ul.append(li);});
+  parent.append(ul);
+ };
  const renderDayPlan=()=>{
   const plan=dayPlans.find(item=>item.day===selectedPlanDay);
-  $('dayPlanContent').innerHTML='';
-  if(!plan){$('planStatus').textContent='Plan not loaded';$('dayPlanVocab').textContent='Unavailable';return;}
+  $('dayPlanContent').innerHTML='';$('lessonContent').innerHTML='';
+  if(!plan){$('planStatus').textContent='Lesson unavailable';$('dayPlanVocab').textContent='Could not load this day.';return;}
   $('planStatus').textContent='Day '+plan.day+' of 70';
-  planFields.forEach((heading,index)=>{
-   const card=document.createElement('article');card.className='plan-item';
-   const title=document.createElement('h3');title.textContent=heading;
-   const body=document.createElement('p');body.textContent=plan.tasks[index]||'See the full plan for details.';
-   card.append(title,body);$('dayPlanContent').append(card);
-  });
-  $('dayPlanVocab').textContent=plan.vocab||'Review your three focus words.';
+  const focus=[['Reading',plan.focus.reading],['Writing Task 1',plan.focus.task1],['Writing Task 2',plan.focus.task2],['Listening & Speaking',plan.focus.listeningSpeaking]];
+  focus.forEach(([heading,value])=>{const card=document.createElement('article');card.className='plan-item';const h=document.createElement('h3');h.textContent=heading;const p=document.createElement('p');p.textContent=value;card.append(h,p);$('dayPlanContent').append(card);});
+  $('dayPlanVocab').textContent=(plan.vocabulary||[]).map(w=>w.word).join(' · ');
+  const reading=addLessonSection('1. Reading — '+plan.reading.title);
+  const passage=document.createElement('p');passage.textContent=plan.reading.passage;reading.append(passage);
+  const strategy=document.createElement('p');strategy.className='lesson-note';strategy.textContent='Strategy: '+plan.reading.strategy;reading.append(strategy);
+  addList(reading,plan.reading.statements.map((q,i)=>(i+1)+'. '+q.q));
+  const readAnswers=document.createElement('details');const readSummary=document.createElement('summary');readSummary.textContent='Reveal Reading answers and explanations';readAnswers.append(readSummary);
+  addList(readAnswers,plan.reading.statements.map(q=>q.answer+' — '+q.why));reading.append(readAnswers);
+  const t1=addLessonSection('2. Writing Task 1 — '+plan.task1.type);
+  const t1data=document.createElement('p');t1data.textContent=plan.task1.data;t1.append(t1data);
+  const t1prompt=document.createElement('p');t1prompt.textContent='Your task: '+plan.task1.prompt;t1.append(t1prompt);addList(t1,plan.task1.checklist);
+  const t2=addLessonSection('3. Writing Task 2 — '+plan.task2.type);
+  const essay=document.createElement('p');essay.textContent=plan.task2.prompt;t2.append(essay);
+  const essayPlan=document.createElement('p');essayPlan.textContent='Suggested approach: '+plan.task2.plan;t2.append(essayPlan);addList(t2,plan.task2.checklist);
+  const listen=addLessonSection('4. Listening — mini practice');
+  const listenInstruction=document.createElement('p');listenInstruction.textContent=plan.listening.instruction;listen.append(listenInstruction);
+  addList(listen,plan.listening.questions.map((q,i)=>(i+1)+'. '+q.q));
+  const transcript=document.createElement('details');const transcriptSummary=document.createElement('summary');transcriptSummary.textContent='Reveal listening transcript and answers';transcript.append(transcriptSummary);
+  const transcriptText=document.createElement('p');transcriptText.textContent='Transcript: '+plan.listening.transcript;transcript.append(transcriptText);
+  addList(transcript,plan.listening.questions.map(q=>q.answer));listen.append(transcript);
+  const speak=addLessonSection('5. Speaking — practise aloud');
+  const p1=document.createElement('p');p1.textContent='Part 1 questions';speak.append(p1);addList(speak,plan.speaking.part1);
+  const p2=document.createElement('p');p2.textContent='Part 2 cue card: '+plan.speaking.part2;speak.append(p2);
+  const p3=document.createElement('p');p3.textContent='Part 3 discussion';speak.append(p3);addList(speak,plan.speaking.part3);
+  const vocabSection=addLessonSection('6. Vocabulary — learn and use all three words');
+  const vocabGrid=document.createElement('div');vocabGrid.className='lesson-vocab';
+  plan.vocabulary.forEach(w=>{const item=document.createElement('div');item.className='lesson-word';const word=document.createElement('b');word.textContent=w.word;const meaning=document.createElement('p');meaning.textContent=w.meaning;const collocation=document.createElement('p');collocation.textContent='Collocation: '+w.collocation;const example=document.createElement('p');example.textContent=w.example;item.append(word,meaning,collocation,example);vocabGrid.append(item);});
+  vocabSection.append(vocabGrid);
+  const finish=addLessonSection('7. Finish today's lesson');
+  addList(finish,['Complete the Reading questions before revealing the answers.','Write the full Task 1 report and Task 2 essay in your notebook or document.','Complete the Listening drill without viewing the transcript first.','Record yourself answering the Speaking questions.','Write one original sentence for each vocabulary word.','Record your scores and reflections in the tracker below.']);
  };
- const choosePlanDay=day=>{
-  selectedPlanDay=Math.min(70,Math.max(1,day));
-  planSelect.value=String(selectedPlanDay);
-  localStorage.setItem(planDayKey,String(selectedPlanDay));
-  renderDayPlan();
- };
+ const choosePlanDay=day=>{selectedPlanDay=Math.min(70,Math.max(1,day));planSelect.value=String(selectedPlanDay);localStorage.setItem(planDayKey,String(selectedPlanDay));renderDayPlan();};
  planSelect.addEventListener('change',()=>choosePlanDay(Number(planSelect.value)));
  $('prevPlanDay').addEventListener('click',()=>choosePlanDay(selectedPlanDay-1));
  $('nextPlanDay').addEventListener('click',()=>choosePlanDay(selectedPlanDay+1));
- const loadDayPlan=async()=>{
-  try{
-   const response=await fetch('./daily-plan.md');
-   if(!response.ok)throw new Error('Could not load daily-plan.md ('+response.status+').');
-   const markdown=await response.text();
-   dayPlans=markdown.split(/\r?\n/).filter(line=>/^\|\s*\d+\s*\|/.test(line)).map(line=>{
-    const cells=line.split('|').slice(1,-1).map(cell=>cell.trim());
-    return {day:Number(cells[0]),tasks:cells.slice(1,5),vocab:cells[5]||''};
-   }).filter(item=>item.day>=1&&item.day<=70);
-   if(dayPlans.length!==70)throw new Error('Expected 70 daily plans but found '+dayPlans.length+'.');
-   renderDayPlan();
-  }catch(error){$('planStatus').textContent='Could not load plan';$('dayPlanContent').innerHTML='';$('dayPlanVocab').textContent=error.message;console.error(error);}
- };
+ if(dayPlans.length===70)renderDayPlan();else $('planStatus').textContent='Plan data error — '+dayPlans.length+' days loaded';
 
  const fields=['readingType','readingScore','readingErrors','task1Type','task1Words','task1Feedback','task2Type','task2Words','task2Feedback','listeningScore','listeningBand','listeningErrors','speakingPractice','speakingFeedback','word1','word2','word3','vocabSentences','lesson','tomorrow'];
- const $=id=>document.getElementById(id);
  const validData=value=>!!value&&typeof value==='object'&&!Array.isArray(value)&&value.days&&typeof value.days==='object'&&value.checks&&typeof value.checks==='object';
  let data={days:{},checks:{}};
  let pin=sessionStorage.getItem(PIN_SESSION_KEY)||'';
