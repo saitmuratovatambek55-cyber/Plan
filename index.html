@@ -159,7 +159,7 @@ footer{color:var(--muted);font-size:13px;margin-top:20px}
    const response=await fetch('./daily-plan.md');
    if(!response.ok)throw new Error('Could not load daily-plan.md ('+response.status+').');
    const markdown=await response.text();
-   dayPlans=markdown.split(/\\r?\\n/).filter(line=>/^\\|\\s*\\d+\\s*\\|/.test(line)).map(line=>{
+   dayPlans=markdown.split(/\r?\n/).filter(line=>/^\|\s*\d+\s*\|/.test(line)).map(line=>{
     const cells=line.split('|').slice(1,-1).map(cell=>cell.trim());
     return {day:Number(cells[0]),tasks:cells.slice(1,5),vocab:cells[5]||''};
    }).filter(item=>item.day>=1&&item.day<=70);
