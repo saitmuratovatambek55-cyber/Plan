@@ -85,7 +85,7 @@
 | 66 | Reading: full mock test 2 | Task 1: mock response in 20 minutes | Task 2: mock essay in 40 minutes | Listening: full mock; Speaking: full mock | consistent, confident, precise |
 | 67 | Review mock 2; compare with mock 1 | Edit Task 1: overview, grouping, comparisons | Edit Task 2: task response, cohesion, grammar | Listening: review; Speaking: final fluency review | prioritise, refine, demonstrate |
 | 68 | Light Reading: 1 passage, careful accuracy | Task 1: one final report, no new techniques | Task 2: one final essay plan + introduction | Listening: one section; Speaking: relaxed Part 1 practice | maintain, consolidate, prepare |
-| 69 | Final diagnostic: full Reading test and score | Final Task 1 timed report | Final Task 2 timed essay | Final full Listening test + Speaking mock; compare all scores | assess, progress, readiness |
+| 69 | Final diagnostic: full Reading test and score | Final Task 1 timed report | Final Task 2 timed essay | Final full Listening test + Speaking mock; compare all scores | assess, progress, readiness |\n| 70 | Review your 70-day results; calculate progress and list remaining weak areas | Review your strongest and weakest Task 1 reports; rewrite one final report | Review your strongest and weakest Task 2 essays; create a personal essay checklist | Review Listening and Speaking results; complete a final reflection and plan your next study stage | sustain, achieve, evaluate |
 
 ## Weekly checkpoints
 - **Days 1–7:** True/False/Not Given, Yes/No/Not Given, and core chart descriptions.
