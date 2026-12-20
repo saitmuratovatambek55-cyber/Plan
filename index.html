@@ -22,6 +22,13 @@ button.secondary{background:var(--panel2);color:var(--text);border:1px solid var
 .actions{display:flex;gap:8px;flex-wrap:wrap}.progress{height:10px;background:#26334d;border-radius:99px;overflow:hidden;margin:10px 0}.progress div{height:100%;background:linear-gradient(90deg,#8294ff,#56d6a0);width:0}
 small{color:var(--muted)}.notice{border-left:3px solid var(--accent);padding:9px 12px;background:#192440;border-radius:7px;color:#cbd6f2;margin-top:12px}
 footer{color:var(--muted);font-size:13px;margin-top:20px}
+.plan-toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0}
+.plan-toolbar select{max-width:180px}
+.plan-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.plan-item{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px}
+.plan-item h3{font-size:14px;margin:0 0 7px;color:var(--good)}
+.plan-item p{color:var(--text);white-space:pre-wrap;margin:0}
+.plan-vocab{margin-top:12px;padding:12px;border:1px dashed var(--line);border-radius:12px}
 @media(max-width:500px){.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:span 2}}
 </style>
 </head>
@@ -31,6 +38,19 @@ footer{color:var(--muted);font-size:13px;margin-top:20px}
  <div><h1>IELTS Progress</h1><p>Your personal study dashboard · Target: Band 8.5</p></div>
  <div class="pill" id="saveState" role="status">● Saving automatically</div>
 </header>
+<section class="card" id="studyPlanCard">
+ <h2>Your 70-Day IELTS Study Plan</h2>
+ <p>Every day has its own Reading focus, Task 1 visual, Task 2 essay, Listening and Speaking practice, and three vocabulary words.</p>
+ <div class="plan-toolbar">
+  <label for="planDaySelect" style="margin:0">Study day</label>
+  <select id="planDaySelect" aria-label="Choose study day"></select>
+  <button class="secondary" id="prevPlanDay" type="button">Previous</button>
+  <button class="secondary" id="nextPlanDay" type="button">Next</button>
+  <span id="planStatus" class="pill">Loading 70-day plan…</span>
+ </div>
+ <div id="dayPlanContent" class="plan-grid"></div>
+ <div class="plan-vocab"><strong>Today's 3 vocabulary words:</strong> <span id="dayPlanVocab">Loading…</span></div>
+</section>
 <section class="card">
  <h2>Today's progress</h2>
  <label for="studyDate">Study date</label><input id="studyDate" type="date">
@@ -105,6 +125,49 @@ footer{color:var(--muted);font-size:13px;margin-top:20px}
  const FUNCTION_NAME='ielts-sync';
  const PIN_SESSION_KEY='ielts-tracker-pin';
  const taskNames=['Reading practice and error review','Writing Task 1 (150+ words)','Writing Task 2 (250+ words)','Listening practice and score','Speaking practice','Learn exactly 3 vocabulary words','Daily reflection'];
+ const planDayKey='ielts-plan-selected-day';
+ let dayPlans=[];
+ const planFields=['Reading','Writing Task 1','Writing Task 2','Listening & Speaking'];
+ let selectedPlanDay=Math.min(70,Math.max(1,Number(localStorage.getItem(planDayKey)||1)));
+ const planSelect=$('planDaySelect');
+ for(let day=1;day<=70;day++){const option=document.createElement('option');option.value=String(day);option.textContent='Day '+day;planSelect.append(option);}
+ planSelect.value=String(selectedPlanDay);
+ const renderDayPlan=()=>{
+  const plan=dayPlans.find(item=>item.day===selectedPlanDay);
+  $('dayPlanContent').innerHTML='';
+  if(!plan){$('planStatus').textContent='Plan not loaded';$('dayPlanVocab').textContent='Unavailable';return;}
+  $('planStatus').textContent='Day '+plan.day+' of 70';
+  planFields.forEach((heading,index)=>{
+   const card=document.createElement('article');card.className='plan-item';
+   const title=document.createElement('h3');title.textContent=heading;
+   const body=document.createElement('p');body.textContent=plan.tasks[index]||'See the full plan for details.';
+   card.append(title,body);$('dayPlanContent').append(card);
+  });
+  $('dayPlanVocab').textContent=plan.vocab||'Review your three focus words.';
+ };
+ const choosePlanDay=day=>{
+  selectedPlanDay=Math.min(70,Math.max(1,day));
+  planSelect.value=String(selectedPlanDay);
+  localStorage.setItem(planDayKey,String(selectedPlanDay));
+  renderDayPlan();
+ };
+ planSelect.addEventListener('change',()=>choosePlanDay(Number(planSelect.value)));
+ $('prevPlanDay').addEventListener('click',()=>choosePlanDay(selectedPlanDay-1));
+ $('nextPlanDay').addEventListener('click',()=>choosePlanDay(selectedPlanDay+1));
+ const loadDayPlan=async()=>{
+  try{
+   const response=await fetch('./daily-plan.md');
+   if(!response.ok)throw new Error('Could not load daily-plan.md ('+response.status+').');
+   const markdown=await response.text();
+   dayPlans=markdown.split(/\\r?\\n/).filter(line=>/^\\|\\s*\\d+\\s*\\|/.test(line)).map(line=>{
+    const cells=line.split('|').slice(1,-1).map(cell=>cell.trim());
+    return {day:Number(cells[0]),tasks:cells.slice(1,5),vocab:cells[5]||''};
+   }).filter(item=>item.day>=1&&item.day<=70);
+   if(dayPlans.length!==70)throw new Error('Expected 70 daily plans but found '+dayPlans.length+'.');
+   renderDayPlan();
+  }catch(error){$('planStatus').textContent='Could not load plan';$('dayPlanContent').innerHTML='';$('dayPlanVocab').textContent=error.message;console.error(error);}
+ };
+
  const fields=['readingType','readingScore','readingErrors','task1Type','task1Words','task1Feedback','task2Type','task2Words','task2Feedback','listeningScore','listeningBand','listeningErrors','speakingPractice','speakingFeedback','word1','word2','word3','vocabSentences','lesson','tomorrow'];
  const $=id=>document.getElementById(id);
  const validData=value=>!!value&&typeof value==='object'&&!Array.isArray(value)&&value.days&&typeof value.days==='object'&&value.checks&&typeof value.checks==='object';
@@ -198,6 +261,7 @@ footer{color:var(--muted);font-size:13px;margin-top:20px}
  $('importFile').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{const imported=JSON.parse(await file.text());if(!validData(imported))throw new Error();data=imported;save();load();alert('Progress backup imported.');}catch(err){alert('That file is not a valid IELTS progress backup.');}e.target.value='';});
  $('clearDay').addEventListener('click',()=>{if(!confirm('Clear all entries for '+current()+'? This cannot be undone unless you exported a backup.'))return;data.days[current()]={};data.checks[current()]=Array(taskNames.length).fill(false);save();load();});
  load();
+ loadDayPlan();
  if(cloudReady){
   if(!pin)connectCloud();
   else cloudRequest('load').then(remote=>{
