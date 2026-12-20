@@ -10,9 +10,9 @@
 
 **[Open the IELTS Progress Dashboard](index.html)**
 
-The dashboard saves entries and daily checkboxes automatically in your browser's local storage. Closing the tab or browser will not normally erase them, and your progress will appear when you reopen the dashboard in the same browser on the same device.
+The dashboard saves progress locally and now includes a Supabase cloud-sync connection. Cloud syncing becomes active only after the Supabase Edge Function is deployed and the project URL and publishable key are added to the dashboard configuration. Until that setup is complete, the dashboard continues to save locally in the current browser.
 
-**Important limitation:** this first version stores progress on the device, not in a cloud account. It does not automatically sync to another device or browser, and clearing browser/site data can erase it. Use **Export backup** in the dashboard regularly. You can later use **Import backup** to restore that file. For automatic cross-device syncing, the project would need user accounts and a cloud database.
+Use **Export backup** regularly as an additional safety copy. You can restore it with **Import backup**.
 
 ## Starting point (provisional)
 These are planning estimates from the initial discussion, not official IELTS scores:
