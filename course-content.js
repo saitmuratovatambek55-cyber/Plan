@@ -32,7 +32,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Line graph",
-      "data": "A line graph shows participation in a reading club: 2019 24%, 2020 31%, 2021 29%, 2022 38%, 2023 46%.",
+      "data": "A line graph shows participation in a reading club: 2019 24%, 2020 31%, 2021 29%, 2022 38%, 2023 46%. The figures relate specifically to public parks.",
       "prompt": "Summarise the main trends and compare key years.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -42,8 +42,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Opinion",
-      "prompt": "Some people believe that schools should teach practical life skills in addition to academic subjects. To what extent do you agree or disagree?",
+      "type": "Discuss both views",
+      "prompt": "Some people argue that public parks should receive greater public investment, while others believe funding should be directed elsewhere. Discuss both views and give your opinion.",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -53,28 +53,28 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The workshop will begin at 9:15 on Thursday in the science building. Participants should register at the front desk and collect a blue folder. The afternoon session has been moved to Room 18.",
+      "transcript": "A short information session about public parks will take place on Monday at 9:15 in the main hall. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "What time does the workshop begin?",
-          "answer": "9:15"
+          "q": "Where will the information session take place?",
+          "answer": "main hall"
         },
         {
-          "q": "Which room is used for the afternoon session?",
-          "answer": "Room 18"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with public parks?",
+        "Has public parks changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to public parks that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving public parks?",
+        "How might public parks develop over the next twenty years?"
       ]
     },
     "vocabulary": [
@@ -130,7 +130,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Bar chart",
-      "data": "A bar chart compares weekly visits to four facilities: library 420, sports centre 610, museum 280, community hall 350.",
+      "data": "A bar chart compares weekly visits to four facilities: library 420, sports centre 610, museum 280, community hall 350. The figures relate specifically to remote education.",
       "prompt": "Summarise the main features and make relevant comparisons.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -140,8 +140,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Discuss both views",
-      "prompt": "Some people think governments should invest more in public transport, while others prefer spending on roads. Discuss both views and give your opinion.",
+      "type": "Opinion",
+      "prompt": "To what extent do you agree or disagree that individuals, rather than governments, should take primary responsibility for improving remote education?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -151,28 +151,28 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The community meeting takes place at Greenfield Centre. Doors open at 6:30, and the presentation starts fifteen minutes later. Visitors can park behind the building, but spaces are limited.",
+      "transcript": "A short information session about remote education will take place on Tuesday at 10:45 in the science building. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where is the meeting?",
-          "answer": "Greenfield Centre"
+          "q": "Where will the information session take place?",
+          "answer": "science building"
         },
         {
-          "q": "When does the presentation start?",
-          "answer": "6:45"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with remote education?",
+        "Has remote education changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to remote education that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving remote education?",
+        "How might remote education develop over the next twenty years?"
       ]
     },
     "vocabulary": [
@@ -189,10 +189,10 @@ window.IELTS_COURSE = [
         "example": "Write your own sentence using “fluctuate” and the collocation “prices fluctuate”."
       },
       {
-        "word": "proportion",
-        "meaning": "a part or share of a whole",
-        "collocation": "a large proportion",
-        "example": "Write your own sentence using “proportion” and the collocation “a large proportion”."
+        "word": "remain",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -228,7 +228,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Pie charts",
-      "data": "Two pie charts compare household budgets in 2010 and 2025: housing 28%/36%, food 27%/19%, transport 15%/21%, other 30%/24%.",
+      "data": "Two pie charts compare household budgets in 2010 and 2025: housing 28%/36%, food 27%/19%, transport 15%/21%, other 30%/24%. The figures relate specifically to urban transport.",
       "prompt": "Summarise the changes and compare the categories.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -239,7 +239,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Advantages and disadvantages",
-      "prompt": "An increasing number of people use online services instead of visiting shops and offices. What are the advantages and disadvantages?",
+      "prompt": "What are the main advantages and disadvantages of recent changes in urban transport?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -249,31 +249,37 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The speaker compared three approaches: interviews, online questionnaires and direct observation. The online questionnaire collected the largest number of responses, while interviews provided the most detailed comments.",
+      "transcript": "A short information session about urban transport will take place on Wednesday at 11:15 in the community centre. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Which method collected the most responses?",
-          "answer": "Online questionnaires"
+          "q": "Where will the information session take place?",
+          "answer": "community centre"
         },
         {
-          "q": "Which method provided the most detailed comments?",
-          "answer": "Interviews"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with urban transport?",
+        "Has urban transport changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to urban transport that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving urban transport?",
+        "How might urban transport develop over the next twenty years?"
       ]
     },
     "vocabulary": [
+      {
+        "word": "proportion",
+        "meaning": "a part or share of a whole",
+        "collocation": "a large proportion",
+        "example": "Write your own sentence using “proportion” and the collocation “a large proportion”."
+      },
       {
         "word": "whereas",
         "meaning": "used to contrast two facts",
@@ -285,12 +291,6 @@ window.IELTS_COURSE = [
         "meaning": "in the same order mentioned",
         "collocation": "20 and 30, respectively",
         "example": "Write your own sentence using “respectively” and the collocation “20 and 30, respectively”."
-      },
-      {
-        "word": "illustrate",
-        "meaning": "to explain by showing an example",
-        "collocation": "illustrate a trend",
-        "example": "Write your own sentence using “illustrate” and the collocation “illustrate a trend”."
       }
     ]
   },
@@ -326,7 +326,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Table",
-      "data": "A table shows average weekly study hours: Group A 12, Group B 16, Group C 14, Group D 9.",
+      "data": "A table shows average weekly study hours: Group A 12, Group B 16, Group C 14, Group D 9. The figures relate specifically to renewable energy.",
       "prompt": "Select the key information and compare the groups.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -337,7 +337,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Problems and solutions",
-      "prompt": "Many cities produce more household waste than their current systems can manage. What problems does this cause, and what solutions are possible?",
+      "prompt": "What problems can arise from changes in renewable energy, and what practical solutions could address them?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -347,48 +347,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "From the main entrance, walk straight past reception and turn right at the stairs. The language laboratory is on the second floor, opposite the computer room.",
+      "transcript": "A short information session about renewable energy will take place on Thursday at 12:45 in the north wing. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where should visitors turn?",
-          "answer": "Right at the stairs"
+          "q": "Where will the information session take place?",
+          "answer": "north wing"
         },
         {
-          "q": "What is opposite the computer room?",
-          "answer": "The language laboratory"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with renewable energy?",
+        "Has renewable energy changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to renewable energy that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving renewable energy?",
+        "How might renewable energy develop over the next twenty years?"
       ]
     },
     "vocabulary": [
+      {
+        "word": "account for",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
+      },
+      {
+        "word": "illustrate",
+        "meaning": "to explain by showing an example",
+        "collocation": "illustrate a trend",
+        "example": "Write your own sentence using “illustrate” and the collocation “illustrate a trend”."
+      },
       {
         "word": "demonstrate",
         "meaning": "to show clearly",
         "collocation": "demonstrate a pattern",
         "example": "Write your own sentence using “demonstrate” and the collocation “demonstrate a pattern”."
-      },
-      {
-        "word": "outweigh",
-        "meaning": "to be more important than",
-        "collocation": "benefits outweigh costs",
-        "example": "Write your own sentence using “outweigh” and the collocation “benefits outweigh costs”."
-      },
-      {
-        "word": "allocate",
-        "meaning": "to distribute for a purpose",
-        "collocation": "allocate resources",
-        "example": "Write your own sentence using “allocate” and the collocation “allocate resources”."
       }
     ]
   },
@@ -424,7 +424,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Process diagram",
-      "data": "A paper recycling process has five stages: used paper is collected, sorted, mixed with water, cleaned, and pressed into new sheets.",
+      "data": "A paper recycling process has five stages: used paper is collected, sorted, mixed with water, cleaned, and pressed into new sheets. The figures relate specifically to museum access.",
       "prompt": "Describe the process from collection to the finished product.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -435,7 +435,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Two-part question",
-      "prompt": "More young adults are moving to large cities. Why is this happening, and what effects can it have on communities?",
+      "prompt": "Why has museum access become increasingly important, and what effects might this have on society?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -445,48 +445,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The lecturer explains that a city can reduce energy use through better insulation, efficient lighting and improved public transport. The largest savings may take several years to appear.",
+      "transcript": "A short information session about museum access will take place on Friday at 13:15 in the library room. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Name one method of reducing city energy use.",
-          "answer": "Better insulation / efficient lighting / improved public transport"
+          "q": "Where will the information session take place?",
+          "answer": "library room"
         },
         {
-          "q": "When may the largest savings appear?",
-          "answer": "Over several years"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with museum access?",
+        "Has museum access changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to museum access that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving museum access?",
+        "How might museum access develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "consequence",
-        "meaning": "a result of an action",
-        "collocation": "a serious consequence",
-        "example": "Write your own sentence using “consequence” and the collocation “a serious consequence”."
+        "word": "advantage",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "address",
-        "meaning": "to deal with a problem",
-        "collocation": "address the issue",
-        "example": "Write your own sentence using “address” and the collocation “address the issue”."
+        "word": "drawback",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "resolve",
-        "meaning": "to solve a difficulty",
-        "collocation": "resolve a problem",
-        "example": "Write your own sentence using “resolve” and the collocation “resolve a problem”."
+        "word": "outweigh",
+        "meaning": "to be more important than",
+        "collocation": "benefits outweigh costs",
+        "example": "Write your own sentence using “outweigh” and the collocation “benefits outweigh costs”."
       }
     ]
   },
@@ -522,7 +522,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Maps",
-      "data": "In 2000, a town square contained a car park, a small shop and a narrow footpath. By 2025, the car park had become a garden, the shop had expanded, and a cycle path had been added.",
+      "data": "In 2000, a town square contained a car park, a small shop and a narrow footpath. By 2025, the car park had become a garden, the shop had expanded, and a cycle path had been added. The figures relate specifically to school meals.",
       "prompt": "Summarise the main changes and compare the two maps.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -533,7 +533,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Positive or negative development",
-      "prompt": "Working and studying remotely has become more common. Is this a positive or negative development?",
+      "prompt": "Some people see recent developments in school meals as positive, while others are concerned about them. Is this a positive or negative development?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -543,48 +543,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The workshop will begin at 9:15 on Thursday in the science building. Participants should register at the front desk and collect a blue folder. The afternoon session has been moved to Room 18.",
+      "transcript": "A short information session about school meals will take place on Saturday at 14:45 in the main hall. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "What time does the workshop begin?",
-          "answer": "9:15"
+          "q": "Where will the information session take place?",
+          "answer": "main hall"
         },
         {
-          "q": "Which room is used for the afternoon session?",
-          "answer": "Room 18"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with school meals?",
+        "Has school meals changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to school meals that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving school meals?",
+        "How might school meals develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "sequence",
-        "meaning": "the order of events",
-        "collocation": "a sequence of stages",
-        "example": "Write your own sentence using “sequence” and the collocation “a sequence of stages”."
+        "word": "allocate",
+        "meaning": "to distribute for a purpose",
+        "collocation": "allocate resources",
+        "example": "Write your own sentence using “allocate” and the collocation “allocate resources”."
       },
       {
-        "word": "subsequent",
-        "meaning": "happening afterwards",
-        "collocation": "subsequent changes",
-        "example": "Write your own sentence using “subsequent” and the collocation “subsequent changes”."
+        "word": "category",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "transform",
-        "meaning": "to change significantly",
-        "collocation": "transform an area",
-        "example": "Write your own sentence using “transform” and the collocation “transform an area”."
+        "word": "minority",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -620,7 +620,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Mixed charts",
-      "data": "A bar chart shows annual visitors to three centres in 2020 and 2025 (A 30/42 thousand; B 45/40 thousand; C 20/35 thousand). A pie chart shows 2025 purposes: study 40%, leisure 35%, research 25%.",
+      "data": "A bar chart shows annual visitors to three centres in 2020 and 2025 (A 30/42 thousand; B 45/40 thousand; C 20/35 thousand). A pie chart shows 2025 purposes: study 40%, leisure 35%, research 25%. The figures relate specifically to water conservation.",
       "prompt": "Summarise the information and highlight key comparisons.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -630,8 +630,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Opinion",
-      "prompt": "Some people believe that schools should teach practical life skills in addition to academic subjects. To what extent do you agree or disagree?",
+      "type": "Discuss both views",
+      "prompt": "Some people argue that water conservation should receive greater public investment, while others believe funding should be directed elsewhere. Discuss both views and give your opinion.",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -641,48 +641,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The community meeting takes place at Greenfield Centre. Doors open at 6:30, and the presentation starts fifteen minutes later. Visitors can park behind the building, but spaces are limited.",
+      "transcript": "A short information session about water conservation will take place on Sunday at 15:15 in the science building. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where is the meeting?",
-          "answer": "Greenfield Centre"
+          "q": "Where will the information session take place?",
+          "answer": "science building"
         },
         {
-          "q": "When does the presentation start?",
-          "answer": "6:45"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with water conservation?",
+        "Has water conservation changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to water conservation that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving water conservation?",
+        "How might water conservation develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "residential",
-        "meaning": "used for people to live in",
-        "collocation": "residential buildings",
-        "example": "Write your own sentence using “residential” and the collocation “residential buildings”."
+        "word": "contribute",
+        "meaning": "to help cause or achieve",
+        "collocation": "contribute to progress",
+        "example": "Write your own sentence using “contribute” and the collocation “contribute to progress”."
       },
       {
-        "word": "evidence",
-        "meaning": "information supporting a claim",
-        "collocation": "provide evidence",
-        "example": "Write your own sentence using “evidence” and the collocation “provide evidence”."
+        "word": "consequence",
+        "meaning": "a result of an action",
+        "collocation": "a serious consequence",
+        "example": "Write your own sentence using “consequence” and the collocation “a serious consequence”."
       },
       {
-        "word": "perspective",
-        "meaning": "a way of thinking about something",
-        "collocation": "consider another perspective",
-        "example": "Write your own sentence using “perspective” and the collocation “consider another perspective”."
+        "word": "address",
+        "meaning": "to deal with a problem",
+        "collocation": "address the issue",
+        "example": "Write your own sentence using “address” and the collocation “address the issue”."
       }
     ]
   },
@@ -718,7 +718,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Line graph",
-      "data": "A line graph shows participation in a reading club: 2019 24%, 2020 31%, 2021 29%, 2022 38%, 2023 46%.",
+      "data": "A line graph shows participation in a reading club: 2019 24%, 2020 31%, 2021 29%, 2022 38%, 2023 46%. The figures relate specifically to community libraries.",
       "prompt": "Summarise the main trends and compare key years.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -728,8 +728,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Discuss both views",
-      "prompt": "Some people think governments should invest more in public transport, while others prefer spending on roads. Discuss both views and give your opinion.",
+      "type": "Opinion",
+      "prompt": "To what extent do you agree or disagree that individuals, rather than governments, should take primary responsibility for improving community libraries?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -739,48 +739,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The speaker compared three approaches: interviews, online questionnaires and direct observation. The online questionnaire collected the largest number of responses, while interviews provided the most detailed comments.",
+      "transcript": "A short information session about community libraries will take place on Monday at 16:45 in the community centre. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Which method collected the most responses?",
-          "answer": "Online questionnaires"
+          "q": "Where will the information session take place?",
+          "answer": "community centre"
         },
         {
-          "q": "Which method provided the most detailed comments?",
-          "answer": "Interviews"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with community libraries?",
+        "Has community libraries changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to community libraries that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving community libraries?",
+        "How might community libraries develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "contrast",
-        "meaning": "a clear difference",
-        "collocation": "in contrast to",
-        "example": "Write your own sentence using “contrast” and the collocation “in contrast to”."
+        "word": "factor",
+        "meaning": "one element affecting a result",
+        "collocation": "a key factor",
+        "example": "Write your own sentence using “factor” and the collocation “a key factor”."
       },
       {
-        "word": "approach",
-        "meaning": "a way of doing something",
-        "collocation": "a practical approach",
-        "example": "Write your own sentence using “approach” and the collocation “a practical approach”."
+        "word": "issue",
+        "meaning": "an important subject or problem",
+        "collocation": "a social issue",
+        "example": "Write your own sentence using “issue” and the collocation “a social issue”."
       },
       {
-        "word": "efficient",
-        "meaning": "working well without waste",
-        "collocation": "an efficient system",
-        "example": "Write your own sentence using “efficient” and the collocation “an efficient system”."
+        "word": "resolve",
+        "meaning": "to solve a difficulty",
+        "collocation": "resolve a problem",
+        "example": "Write your own sentence using “resolve” and the collocation “resolve a problem”."
       }
     ]
   },
@@ -816,7 +816,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Bar chart",
-      "data": "A bar chart compares weekly visits to four facilities: library 420, sports centre 610, museum 280, community hall 350.",
+      "data": "A bar chart compares weekly visits to four facilities: library 420, sports centre 610, museum 280, community hall 350. The figures relate specifically to cycling infrastructure.",
       "prompt": "Summarise the main features and make relevant comparisons.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -827,7 +827,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Advantages and disadvantages",
-      "prompt": "An increasing number of people use online services instead of visiting shops and offices. What are the advantages and disadvantages?",
+      "prompt": "What are the main advantages and disadvantages of recent changes in cycling infrastructure?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -837,48 +837,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "From the main entrance, walk straight past reception and turn right at the stairs. The language laboratory is on the second floor, opposite the computer room.",
+      "transcript": "A short information session about cycling infrastructure will take place on Tuesday at 9:15 in the north wing. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where should visitors turn?",
-          "answer": "Right at the stairs"
+          "q": "Where will the information session take place?",
+          "answer": "north wing"
         },
         {
-          "q": "What is opposite the computer room?",
-          "answer": "The language laboratory"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with cycling infrastructure?",
+        "Has cycling infrastructure changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to cycling infrastructure that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving cycling infrastructure?",
+        "How might cycling infrastructure develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "consume",
-        "meaning": "to use a resource",
-        "collocation": "consume electricity",
-        "example": "Write your own sentence using “consume” and the collocation “consume electricity”."
+        "word": "sequence",
+        "meaning": "the order of events",
+        "collocation": "a sequence of stages",
+        "example": "Write your own sentence using “sequence” and the collocation “a sequence of stages”."
       },
       {
-        "word": "obtain",
-        "meaning": "to get something",
-        "collocation": "obtain information",
-        "example": "Write your own sentence using “obtain” and the collocation “obtain information”."
+        "word": "stage",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "maintain",
-        "meaning": "to keep at the same level",
-        "collocation": "maintain quality",
-        "example": "Write your own sentence using “maintain” and the collocation “maintain quality”."
+        "word": "process",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -914,7 +914,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Pie charts",
-      "data": "Two pie charts compare household budgets in 2010 and 2025: housing 28%/36%, food 27%/19%, transport 15%/21%, other 30%/24%.",
+      "data": "Two pie charts compare household budgets in 2010 and 2025: housing 28%/36%, food 27%/19%, transport 15%/21%, other 30%/24%. The figures relate specifically to flexible work.",
       "prompt": "Summarise the changes and compare the categories.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -925,7 +925,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Problems and solutions",
-      "prompt": "Many cities produce more household waste than their current systems can manage. What problems does this cause, and what solutions are possible?",
+      "prompt": "What problems can arise from changes in flexible work, and what practical solutions could address them?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -935,48 +935,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The lecturer explains that a city can reduce energy use through better insulation, efficient lighting and improved public transport. The largest savings may take several years to appear.",
+      "transcript": "A short information session about flexible work will take place on Wednesday at 10:45 in the library room. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Name one method of reducing city energy use.",
-          "answer": "Better insulation / efficient lighting / improved public transport"
+          "q": "Where will the information session take place?",
+          "answer": "library room"
         },
         {
-          "q": "When may the largest savings appear?",
-          "answer": "Over several years"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with flexible work?",
+        "Has flexible work changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to flexible work that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving flexible work?",
+        "How might flexible work develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "decline",
-        "meaning": "to decrease",
-        "collocation": "a gradual decline",
-        "example": "Write your own sentence using “decline” and the collocation “a gradual decline”."
+        "word": "initial",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "dramatic",
-        "meaning": "sudden or very noticeable",
-        "collocation": "a dramatic change",
-        "example": "Write your own sentence using “dramatic” and the collocation “a dramatic change”."
+        "word": "subsequent",
+        "meaning": "happening afterwards",
+        "collocation": "subsequent changes",
+        "example": "Write your own sentence using “subsequent” and the collocation “subsequent changes”."
       },
       {
-        "word": "approximately",
-        "meaning": "close to an exact amount",
-        "collocation": "approximately 40 percent",
-        "example": "Write your own sentence using “approximately” and the collocation “approximately 40 percent”."
+        "word": "final",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -1012,7 +1012,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Table",
-      "data": "A table shows average weekly study hours: Group A 12, Group B 16, Group C 14, Group D 9.",
+      "data": "A table shows average weekly study hours: Group A 12, Group B 16, Group C 14, Group D 9. The figures relate specifically to local tourism.",
       "prompt": "Select the key information and compare the groups.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -1023,7 +1023,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Two-part question",
-      "prompt": "More young adults are moving to large cities. Why is this happening, and what effects can it have on communities?",
+      "prompt": "Why has local tourism become increasingly important, and what effects might this have on society?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -1033,48 +1033,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The workshop will begin at 9:15 on Thursday in the science building. Participants should register at the front desk and collect a blue folder. The afternoon session has been moved to Room 18.",
+      "transcript": "A short information session about local tourism will take place on Thursday at 11:15 in the main hall. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "What time does the workshop begin?",
-          "answer": "9:15"
+          "q": "Where will the information session take place?",
+          "answer": "main hall"
         },
         {
-          "q": "Which room is used for the afternoon session?",
-          "answer": "Room 18"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with local tourism?",
+        "Has local tourism changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to local tourism that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving local tourism?",
+        "How might local tourism develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "relevant",
-        "meaning": "closely connected to the topic",
-        "collocation": "relevant information",
-        "example": "Write your own sentence using “relevant” and the collocation “relevant information”."
+        "word": "transform",
+        "meaning": "to change significantly",
+        "collocation": "transform an area",
+        "example": "Write your own sentence using “transform” and the collocation “transform an area”."
       },
       {
-        "word": "precise",
-        "meaning": "exact and accurate",
-        "collocation": "precise measurements",
-        "example": "Write your own sentence using “precise” and the collocation “precise measurements”."
+        "word": "expand",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "interpret",
-        "meaning": "to explain the meaning of",
-        "collocation": "interpret the results",
-        "example": "Write your own sentence using “interpret” and the collocation “interpret the results”."
+        "word": "replace",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -1110,7 +1110,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Process diagram",
-      "data": "A paper recycling process has five stages: used paper is collected, sorted, mixed with water, cleaned, and pressed into new sheets.",
+      "data": "A paper recycling process has five stages: used paper is collected, sorted, mixed with water, cleaned, and pressed into new sheets. The figures relate specifically to sustainable farming.",
       "prompt": "Describe the process from collection to the finished product.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -1121,7 +1121,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Positive or negative development",
-      "prompt": "Working and studying remotely has become more common. Is this a positive or negative development?",
+      "prompt": "Some people see recent developments in sustainable farming as positive, while others are concerned about them. Is this a positive or negative development?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -1131,48 +1131,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The community meeting takes place at Greenfield Centre. Doors open at 6:30, and the presentation starts fifteen minutes later. Visitors can park behind the building, but spaces are limited.",
+      "transcript": "A short information session about sustainable farming will take place on Friday at 12:45 in the science building. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where is the meeting?",
-          "answer": "Greenfield Centre"
+          "q": "Where will the information session take place?",
+          "answer": "science building"
         },
         {
-          "q": "When does the presentation start?",
-          "answer": "6:45"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with sustainable farming?",
+        "Has sustainable farming changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to sustainable farming that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving sustainable farming?",
+        "How might sustainable farming develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "adapt",
-        "meaning": "to change to suit a situation",
-        "collocation": "adapt to change",
-        "example": "Write your own sentence using “adapt” and the collocation “adapt to change”."
+        "word": "urban",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "opportunity",
-        "meaning": "a chance to do something",
-        "collocation": "equal opportunity",
-        "example": "Write your own sentence using “opportunity” and the collocation “equal opportunity”."
+        "word": "residential",
+        "meaning": "used for people to live in",
+        "collocation": "residential buildings",
+        "example": "Write your own sentence using “residential” and the collocation “residential buildings”."
       },
       {
-        "word": "affordable",
-        "meaning": "not too expensive",
-        "collocation": "affordable housing",
-        "example": "Write your own sentence using “affordable” and the collocation “affordable housing”."
+        "word": "facility",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -1208,7 +1208,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Maps",
-      "data": "In 2000, a town square contained a car park, a small shop and a narrow footpath. By 2025, the car park had become a garden, the shop had expanded, and a cycle path had been added.",
+      "data": "In 2000, a town square contained a car park, a small shop and a narrow footpath. By 2025, the car park had become a garden, the shop had expanded, and a cycle path had been added. The figures relate specifically to wildlife protection.",
       "prompt": "Summarise the main changes and compare the two maps.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -1218,8 +1218,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Opinion",
-      "prompt": "Some people believe that schools should teach practical life skills in addition to academic subjects. To what extent do you agree or disagree?",
+      "type": "Discuss both views",
+      "prompt": "Some people argue that wildlife protection should receive greater public investment, while others believe funding should be directed elsewhere. Discuss both views and give your opinion.",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -1229,48 +1229,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The speaker compared three approaches: interviews, online questionnaires and direct observation. The online questionnaire collected the largest number of responses, while interviews provided the most detailed comments.",
+      "transcript": "A short information session about wildlife protection will take place on Saturday at 13:15 in the community centre. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Which method collected the most responses?",
-          "answer": "Online questionnaires"
+          "q": "Where will the information session take place?",
+          "answer": "community centre"
         },
         {
-          "q": "Which method provided the most detailed comments?",
-          "answer": "Interviews"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with wildlife protection?",
+        "Has wildlife protection changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to wildlife protection that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving wildlife protection?",
+        "How might wildlife protection develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "sustainable",
-        "meaning": "able to continue long term",
-        "collocation": "sustainable development",
-        "example": "Write your own sentence using “sustainable” and the collocation “sustainable development”."
+        "word": "evidence",
+        "meaning": "information supporting a claim",
+        "collocation": "provide evidence",
+        "example": "Write your own sentence using “evidence” and the collocation “provide evidence”."
       },
       {
-        "word": "beneficial",
-        "meaning": "having a positive effect",
-        "collocation": "beneficial outcomes",
-        "example": "Write your own sentence using “beneficial” and the collocation “beneficial outcomes”."
+        "word": "claim",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "harmful",
-        "meaning": "causing damage",
-        "collocation": "harmful effects",
-        "example": "Write your own sentence using “harmful” and the collocation “harmful effects”."
+        "word": "perspective",
+        "meaning": "a way of thinking about something",
+        "collocation": "consider another perspective",
+        "example": "Write your own sentence using “perspective” and the collocation “consider another perspective”."
       }
     ]
   },
@@ -1306,7 +1306,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Mixed charts",
-      "data": "A bar chart shows annual visitors to three centres in 2020 and 2025 (A 30/42 thousand; B 45/40 thousand; C 20/35 thousand). A pie chart shows 2025 purposes: study 40%, leisure 35%, research 25%.",
+      "data": "A bar chart shows annual visitors to three centres in 2020 and 2025 (A 30/42 thousand; B 45/40 thousand; C 20/35 thousand). A pie chart shows 2025 purposes: study 40%, leisure 35%, research 25%. The figures relate specifically to digital technology.",
       "prompt": "Summarise the information and highlight key comparisons.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -1316,8 +1316,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Discuss both views",
-      "prompt": "Some people think governments should invest more in public transport, while others prefer spending on roads. Discuss both views and give your opinion.",
+      "type": "Opinion",
+      "prompt": "To what extent do you agree or disagree that individuals, rather than governments, should take primary responsibility for improving digital technology?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -1327,48 +1327,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "From the main entrance, walk straight past reception and turn right at the stairs. The language laboratory is on the second floor, opposite the computer room.",
+      "transcript": "A short information session about digital technology will take place on Sunday at 14:45 in the north wing. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where should visitors turn?",
-          "answer": "Right at the stairs"
+          "q": "Where will the information session take place?",
+          "answer": "north wing"
         },
         {
-          "q": "What is opposite the computer room?",
-          "answer": "The language laboratory"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with digital technology?",
+        "Has digital technology changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to digital technology that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving digital technology?",
+        "How might digital technology develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "priority",
-        "meaning": "something more important than others",
-        "collocation": "a top priority",
-        "example": "Write your own sentence using “priority” and the collocation “a top priority”."
+        "word": "contrast",
+        "meaning": "a clear difference",
+        "collocation": "in contrast to",
+        "example": "Write your own sentence using “contrast” and the collocation “in contrast to”."
       },
       {
-        "word": "outcome",
-        "meaning": "the result of an action",
-        "collocation": "a positive outcome",
-        "example": "Write your own sentence using “outcome” and the collocation “a positive outcome”."
+        "word": "similar",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "persuade",
-        "meaning": "to make someone agree",
-        "collocation": "persuade the audience",
-        "example": "Write your own sentence using “persuade” and the collocation “persuade the audience”."
+        "word": "differ",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -1404,7 +1404,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Line graph",
-      "data": "A line graph shows participation in a reading club: 2019 24%, 2020 31%, 2021 29%, 2022 38%, 2023 46%.",
+      "data": "A line graph shows participation in a reading club: 2019 24%, 2020 31%, 2021 29%, 2022 38%, 2023 46%. The figures relate specifically to healthcare access.",
       "prompt": "Summarise the main trends and compare key years.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -1415,7 +1415,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Advantages and disadvantages",
-      "prompt": "An increasing number of people use online services instead of visiting shops and offices. What are the advantages and disadvantages?",
+      "prompt": "What are the main advantages and disadvantages of recent changes in healthcare access?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -1425,48 +1425,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The lecturer explains that a city can reduce energy use through better insulation, efficient lighting and improved public transport. The largest savings may take several years to appear.",
+      "transcript": "A short information session about healthcare access will take place on Monday at 15:15 in the library room. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Name one method of reducing city energy use.",
-          "answer": "Better insulation / efficient lighting / improved public transport"
+          "q": "Where will the information session take place?",
+          "answer": "library room"
         },
         {
-          "q": "When may the largest savings appear?",
-          "answer": "Over several years"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with healthcare access?",
+        "Has healthcare access changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to healthcare access that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving healthcare access?",
+        "How might healthcare access develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "acknowledge",
-        "meaning": "to accept or recognise",
-        "collocation": "acknowledge a concern",
-        "example": "Write your own sentence using “acknowledge” and the collocation “acknowledge a concern”."
+        "word": "research",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "implication",
-        "meaning": "a possible effect or meaning",
-        "collocation": "long-term implications",
-        "example": "Write your own sentence using “implication” and the collocation “long-term implications”."
+        "word": "approach",
+        "meaning": "a way of doing something",
+        "collocation": "a practical approach",
+        "example": "Write your own sentence using “approach” and the collocation “a practical approach”."
       },
       {
-        "word": "measure",
-        "meaning": "an action taken to achieve a goal",
-        "collocation": "introduce a measure",
-        "example": "Write your own sentence using “measure” and the collocation “introduce a measure”."
+        "word": "method",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -1502,7 +1502,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Bar chart",
-      "data": "A bar chart compares weekly visits to four facilities: library 420, sports centre 610, museum 280, community hall 350.",
+      "data": "A bar chart compares weekly visits to four facilities: library 420, sports centre 610, museum 280, community hall 350. The figures relate specifically to affordable housing.",
       "prompt": "Summarise the main features and make relevant comparisons.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -1513,7 +1513,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Problems and solutions",
-      "prompt": "Many cities produce more household waste than their current systems can manage. What problems does this cause, and what solutions are possible?",
+      "prompt": "What problems can arise from changes in affordable housing, and what practical solutions could address them?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -1523,48 +1523,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The workshop will begin at 9:15 on Thursday in the science building. Participants should register at the front desk and collect a blue folder. The afternoon session has been moved to Room 18.",
+      "transcript": "A short information session about affordable housing will take place on Tuesday at 16:45 in the main hall. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "What time does the workshop begin?",
-          "answer": "9:15"
+          "q": "Where will the information session take place?",
+          "answer": "main hall"
         },
         {
-          "q": "Which room is used for the afternoon session?",
-          "answer": "Room 18"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with affordable housing?",
+        "Has affordable housing changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to affordable housing that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving affordable housing?",
+        "How might affordable housing develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "prevent",
-        "meaning": "to stop something happening",
-        "collocation": "prevent pollution",
-        "example": "Write your own sentence using “prevent” and the collocation “prevent pollution”."
+        "word": "effective",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "reveal",
-        "meaning": "to make something known",
-        "collocation": "the results reveal",
-        "example": "Write your own sentence using “reveal” and the collocation “the results reveal”."
+        "word": "practical",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "reliable",
-        "meaning": "able to be trusted",
-        "collocation": "reliable information",
-        "example": "Write your own sentence using “reliable” and the collocation “reliable information”."
+        "word": "efficient",
+        "meaning": "working well without waste",
+        "collocation": "an efficient system",
+        "example": "Write your own sentence using “efficient” and the collocation “an efficient system”."
       }
     ]
   },
@@ -1600,7 +1600,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Pie charts",
-      "data": "Two pie charts compare household budgets in 2010 and 2025: housing 28%/36%, food 27%/19%, transport 15%/21%, other 30%/24%.",
+      "data": "Two pie charts compare household budgets in 2010 and 2025: housing 28%/36%, food 27%/19%, transport 15%/21%, other 30%/24%. The figures relate specifically to youth employment.",
       "prompt": "Summarise the changes and compare the categories.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -1611,7 +1611,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Two-part question",
-      "prompt": "More young adults are moving to large cities. Why is this happening, and what effects can it have on communities?",
+      "prompt": "Why has youth employment become increasingly important, and what effects might this have on society?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -1621,48 +1621,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The community meeting takes place at Greenfield Centre. Doors open at 6:30, and the presentation starts fifteen minutes later. Visitors can park behind the building, but spaces are limited.",
+      "transcript": "A short information session about youth employment will take place on Wednesday at 9:15 in the science building. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where is the meeting?",
-          "answer": "Greenfield Centre"
+          "q": "Where will the information session take place?",
+          "answer": "science building"
         },
         {
-          "q": "When does the presentation start?",
-          "answer": "6:45"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with youth employment?",
+        "Has youth employment changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to youth employment that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving youth employment?",
+        "How might youth employment develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "widespread",
-        "meaning": "existing in many places",
-        "collocation": "widespread use",
-        "example": "Write your own sentence using “widespread” and the collocation “widespread use”."
+        "word": "consume",
+        "meaning": "to use a resource",
+        "collocation": "consume electricity",
+        "example": "Write your own sentence using “consume” and the collocation “consume electricity”."
       },
       {
-        "word": "nevertheless",
-        "meaning": "despite what was just said",
-        "collocation": "nevertheless, it continued",
-        "example": "Write your own sentence using “nevertheless” and the collocation “nevertheless, it continued”."
+        "word": "obtain",
+        "meaning": "to get something",
+        "collocation": "obtain information",
+        "example": "Write your own sentence using “obtain” and the collocation “obtain information”."
       },
       {
-        "word": "consequently",
-        "meaning": "as a result",
-        "collocation": "consequently, costs fell",
-        "example": "Write your own sentence using “consequently” and the collocation “consequently, costs fell”."
+        "word": "provide",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -1698,7 +1698,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Table",
-      "data": "A table shows average weekly study hours: Group A 12, Group B 16, Group C 14, Group D 9.",
+      "data": "A table shows average weekly study hours: Group A 12, Group B 16, Group C 14, Group D 9. The figures relate specifically to plastic recycling.",
       "prompt": "Select the key information and compare the groups.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -1709,7 +1709,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Positive or negative development",
-      "prompt": "Working and studying remotely has become more common. Is this a positive or negative development?",
+      "prompt": "Some people see recent developments in plastic recycling as positive, while others are concerned about them. Is this a positive or negative development?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -1719,48 +1719,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The speaker compared three approaches: interviews, online questionnaires and direct observation. The online questionnaire collected the largest number of responses, while interviews provided the most detailed comments.",
+      "transcript": "A short information session about plastic recycling will take place on Thursday at 10:45 in the community centre. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Which method collected the most responses?",
-          "answer": "Online questionnaires"
+          "q": "Where will the information session take place?",
+          "answer": "community centre"
         },
         {
-          "q": "Which method provided the most detailed comments?",
-          "answer": "Interviews"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with plastic recycling?",
+        "Has plastic recycling changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to plastic recycling that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving plastic recycling?",
+        "How might plastic recycling develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "coherent",
-        "meaning": "logical and well organised",
-        "collocation": "a coherent argument",
-        "example": "Write your own sentence using “coherent” and the collocation “a coherent argument”."
+        "word": "benefit",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "adequate",
-        "meaning": "enough for a purpose",
-        "collocation": "adequate preparation",
-        "example": "Write your own sentence using “adequate” and the collocation “adequate preparation”."
+        "word": "impact",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "substantial",
-        "meaning": "large in amount or degree",
-        "collocation": "a substantial rise",
-        "example": "Write your own sentence using “substantial” and the collocation “a substantial rise”."
+        "word": "resource",
+        "meaning": "a useful supply or asset",
+        "collocation": "natural resources",
+        "example": "Write your own sentence using “resource” and the collocation “natural resources”."
       }
     ]
   },
@@ -1796,7 +1796,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Process diagram",
-      "data": "A paper recycling process has five stages: used paper is collected, sorted, mixed with water, cleaned, and pressed into new sheets.",
+      "data": "A paper recycling process has five stages: used paper is collected, sorted, mixed with water, cleaned, and pressed into new sheets. The figures relate specifically to sports facilities.",
       "prompt": "Describe the process from collection to the finished product.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -1806,8 +1806,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Opinion",
-      "prompt": "Some people believe that schools should teach practical life skills in addition to academic subjects. To what extent do you agree or disagree?",
+      "type": "Discuss both views",
+      "prompt": "Some people argue that sports facilities should receive greater public investment, while others believe funding should be directed elsewhere. Discuss both views and give your opinion.",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -1817,48 +1817,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "From the main entrance, walk straight past reception and turn right at the stairs. The language laboratory is on the second floor, opposite the computer room.",
+      "transcript": "A short information session about sports facilities will take place on Friday at 11:15 in the north wing. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where should visitors turn?",
-          "answer": "Right at the stairs"
+          "q": "Where will the information session take place?",
+          "answer": "north wing"
         },
         {
-          "q": "What is opposite the computer room?",
-          "answer": "The language laboratory"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with sports facilities?",
+        "Has sports facilities changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to sports facilities that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving sports facilities?",
+        "How might sports facilities develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "marginal",
-        "meaning": "small or slight",
-        "collocation": "a marginal increase",
-        "example": "Write your own sentence using “marginal” and the collocation “a marginal increase”."
+        "word": "maintain",
+        "meaning": "to keep at the same level",
+        "collocation": "maintain quality",
+        "example": "Write your own sentence using “maintain” and the collocation “maintain quality”."
       },
       {
-        "word": "generate",
-        "meaning": "to produce",
-        "collocation": "generate electricity",
-        "example": "Write your own sentence using “generate” and the collocation “generate electricity”."
+        "word": "improve",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "influence",
-        "meaning": "to affect something",
-        "collocation": "influence behaviour",
-        "example": "Write your own sentence using “influence” and the collocation “influence behaviour”."
+        "word": "decline",
+        "meaning": "to decrease",
+        "collocation": "a gradual decline",
+        "example": "Write your own sentence using “decline” and the collocation “a gradual decline”."
       }
     ]
   },
@@ -1894,7 +1894,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Maps",
-      "data": "In 2000, a town square contained a car park, a small shop and a narrow footpath. By 2025, the car park had become a garden, the shop had expanded, and a cycle path had been added.",
+      "data": "In 2000, a town square contained a car park, a small shop and a narrow footpath. By 2025, the car park had become a garden, the shop had expanded, and a cycle path had been added. The figures relate specifically to language learning.",
       "prompt": "Summarise the main changes and compare the two maps.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -1904,8 +1904,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Discuss both views",
-      "prompt": "Some people think governments should invest more in public transport, while others prefer spending on roads. Discuss both views and give your opinion.",
+      "type": "Opinion",
+      "prompt": "To what extent do you agree or disagree that individuals, rather than governments, should take primary responsibility for improving language learning?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -1915,48 +1915,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The lecturer explains that a city can reduce energy use through better insulation, efficient lighting and improved public transport. The largest savings may take several years to appear.",
+      "transcript": "A short information session about language learning will take place on Saturday at 12:45 in the library room. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Name one method of reducing city energy use.",
-          "answer": "Better insulation / efficient lighting / improved public transport"
+          "q": "Where will the information session take place?",
+          "answer": "library room"
         },
         {
-          "q": "When may the largest savings appear?",
-          "answer": "Over several years"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with language learning?",
+        "Has language learning changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to language learning that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving language learning?",
+        "How might language learning develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "mitigate",
-        "meaning": "to make something less harmful",
-        "collocation": "mitigate the effects",
-        "example": "Write your own sentence using “mitigate” and the collocation “mitigate the effects”."
+        "word": "increase",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "enhance",
-        "meaning": "to improve or increase",
-        "collocation": "enhance performance",
-        "example": "Write your own sentence using “enhance” and the collocation “enhance performance”."
+        "word": "decrease",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "undermine",
-        "meaning": "to weaken",
-        "collocation": "undermine confidence",
-        "example": "Write your own sentence using “undermine” and the collocation “undermine confidence”."
+        "word": "peak",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -1992,7 +1992,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Mixed charts",
-      "data": "A bar chart shows annual visitors to three centres in 2020 and 2025 (A 30/42 thousand; B 45/40 thousand; C 20/35 thousand). A pie chart shows 2025 purposes: study 40%, leisure 35%, research 25%.",
+      "data": "A bar chart shows annual visitors to three centres in 2020 and 2025 (A 30/42 thousand; B 45/40 thousand; C 20/35 thousand). A pie chart shows 2025 purposes: study 40%, leisure 35%, research 25%. The figures relate specifically to climate research.",
       "prompt": "Summarise the information and highlight key comparisons.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -2003,7 +2003,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Advantages and disadvantages",
-      "prompt": "An increasing number of people use online services instead of visiting shops and offices. What are the advantages and disadvantages?",
+      "prompt": "What are the main advantages and disadvantages of recent changes in climate research?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -2013,48 +2013,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The workshop will begin at 9:15 on Thursday in the science building. Participants should register at the front desk and collect a blue folder. The afternoon session has been moved to Room 18.",
+      "transcript": "A short information session about climate research will take place on Sunday at 13:15 in the main hall. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "What time does the workshop begin?",
-          "answer": "9:15"
+          "q": "Where will the information session take place?",
+          "answer": "main hall"
         },
         {
-          "q": "Which room is used for the afternoon session?",
-          "answer": "Room 18"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with climate research?",
+        "Has climate research changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to climate research that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving climate research?",
+        "How might climate research develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "implement",
-        "meaning": "to put a plan into action",
-        "collocation": "implement a policy",
-        "example": "Write your own sentence using “implement” and the collocation “implement a policy”."
+        "word": "stable",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "promote",
-        "meaning": "to encourage or support",
-        "collocation": "promote healthy habits",
-        "example": "Write your own sentence using “promote” and the collocation “promote healthy habits”."
+        "word": "gradual",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "restrict",
-        "meaning": "to limit",
-        "collocation": "restrict access",
-        "example": "Write your own sentence using “restrict” and the collocation “restrict access”."
+        "word": "dramatic",
+        "meaning": "sudden or very noticeable",
+        "collocation": "a dramatic change",
+        "example": "Write your own sentence using “dramatic” and the collocation “a dramatic change”."
       }
     ]
   },
@@ -2090,7 +2090,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Line graph",
-      "data": "A line graph shows participation in a reading club: 2019 24%, 2020 31%, 2021 29%, 2022 38%, 2023 46%.",
+      "data": "A line graph shows participation in a reading club: 2019 24%, 2020 31%, 2021 29%, 2022 38%, 2023 46%. The figures relate specifically to volunteer programmes.",
       "prompt": "Summarise the main trends and compare key years.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -2101,7 +2101,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Problems and solutions",
-      "prompt": "Many cities produce more household waste than their current systems can manage. What problems does this cause, and what solutions are possible?",
+      "prompt": "What problems can arise from changes in volunteer programmes, and what practical solutions could address them?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -2111,48 +2111,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The community meeting takes place at Greenfield Centre. Doors open at 6:30, and the presentation starts fifteen minutes later. Visitors can park behind the building, but spaces are limited.",
+      "transcript": "A short information session about volunteer programmes will take place on Monday at 14:45 in the science building. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where is the meeting?",
-          "answer": "Greenfield Centre"
+          "q": "Where will the information session take place?",
+          "answer": "science building"
         },
         {
-          "q": "When does the presentation start?",
-          "answer": "6:45"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with volunteer programmes?",
+        "Has volunteer programmes changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to volunteer programmes that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving volunteer programmes?",
+        "How might volunteer programmes develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "infrastructure",
-        "meaning": "basic systems and facilities",
-        "collocation": "transport infrastructure",
-        "example": "Write your own sentence using “infrastructure” and the collocation “transport infrastructure”."
+        "word": "approximately",
+        "meaning": "close to an exact amount",
+        "collocation": "approximately 40 percent",
+        "example": "Write your own sentence using “approximately” and the collocation “approximately 40 percent”."
       },
       {
-        "word": "urbanisation",
-        "meaning": "growth of towns and cities",
-        "collocation": "rapid urbanisation",
-        "example": "Write your own sentence using “urbanisation” and the collocation “rapid urbanisation”."
+        "word": "nearly",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "conservation",
-        "meaning": "protection of nature or resources",
-        "collocation": "wildlife conservation",
-        "example": "Write your own sentence using “conservation” and the collocation “wildlife conservation”."
+        "word": "just over",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -2188,7 +2188,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Bar chart",
-      "data": "A bar chart compares weekly visits to four facilities: library 420, sports centre 610, museum 280, community hall 350.",
+      "data": "A bar chart compares weekly visits to four facilities: library 420, sports centre 610, museum 280, community hall 350. The figures relate specifically to public safety.",
       "prompt": "Summarise the main features and make relevant comparisons.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -2199,7 +2199,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Two-part question",
-      "prompt": "More young adults are moving to large cities. Why is this happening, and what effects can it have on communities?",
+      "prompt": "Why has public safety become increasingly important, and what effects might this have on society?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -2209,48 +2209,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The speaker compared three approaches: interviews, online questionnaires and direct observation. The online questionnaire collected the largest number of responses, while interviews provided the most detailed comments.",
+      "transcript": "A short information session about public safety will take place on Tuesday at 15:15 in the community centre. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Which method collected the most responses?",
-          "answer": "Online questionnaires"
+          "q": "Where will the information session take place?",
+          "answer": "community centre"
         },
         {
-          "q": "Which method provided the most detailed comments?",
-          "answer": "Interviews"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with public safety?",
+        "Has public safety changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to public safety that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving public safety?",
+        "How might public safety develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "innovation",
-        "meaning": "a new idea or method",
-        "collocation": "technological innovation",
-        "example": "Write your own sentence using “innovation” and the collocation “technological innovation”."
+        "word": "percentage",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "awareness",
-        "meaning": "knowledge or understanding",
-        "collocation": "raise awareness",
-        "example": "Write your own sentence using “awareness” and the collocation “raise awareness”."
+        "word": "figure",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "development",
-        "meaning": "growth or change over time",
-        "collocation": "economic development",
-        "example": "Write your own sentence using “development” and the collocation “economic development”."
+        "word": "amount",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -2286,7 +2286,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Pie charts",
-      "data": "Two pie charts compare household budgets in 2010 and 2025: housing 28%/36%, food 27%/19%, transport 15%/21%, other 30%/24%.",
+      "data": "Two pie charts compare household budgets in 2010 and 2025: housing 28%/36%, food 27%/19%, transport 15%/21%, other 30%/24%. The figures relate specifically to shopping habits.",
       "prompt": "Summarise the changes and compare the categories.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -2297,7 +2297,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Positive or negative development",
-      "prompt": "Working and studying remotely has become more common. Is this a positive or negative development?",
+      "prompt": "Some people see recent developments in shopping habits as positive, while others are concerned about them. Is this a positive or negative development?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -2307,48 +2307,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "From the main entrance, walk straight past reception and turn right at the stairs. The language laboratory is on the second floor, opposite the computer room.",
+      "transcript": "A short information session about shopping habits will take place on Wednesday at 16:45 in the north wing. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where should visitors turn?",
-          "answer": "Right at the stairs"
+          "q": "Where will the information session take place?",
+          "answer": "north wing"
         },
         {
-          "q": "What is opposite the computer room?",
-          "answer": "The language laboratory"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with shopping habits?",
+        "Has shopping habits changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to shopping habits that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving shopping habits?",
+        "How might shopping habits develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "contribute",
-        "meaning": "to help cause or achieve",
-        "collocation": "contribute to progress",
-        "example": "Write your own sentence using “contribute” and the collocation “contribute to progress”."
+        "word": "represent",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "factor",
-        "meaning": "one element affecting a result",
-        "collocation": "a key factor",
-        "example": "Write your own sentence using “factor” and the collocation “a key factor”."
+        "word": "indicate",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "issue",
-        "meaning": "an important subject or problem",
-        "collocation": "a social issue",
-        "example": "Write your own sentence using “issue” and the collocation “a social issue”."
+        "word": "account",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -2384,7 +2384,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Table",
-      "data": "A table shows average weekly study hours: Group A 12, Group B 16, Group C 14, Group D 9.",
+      "data": "A table shows average weekly study hours: Group A 12, Group B 16, Group C 14, Group D 9. The figures relate specifically to food production.",
       "prompt": "Select the key information and compare the groups.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -2394,8 +2394,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Opinion",
-      "prompt": "Some people believe that schools should teach practical life skills in addition to academic subjects. To what extent do you agree or disagree?",
+      "type": "Discuss both views",
+      "prompt": "Some people argue that food production should receive greater public investment, while others believe funding should be directed elsewhere. Discuss both views and give your opinion.",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -2405,48 +2405,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The lecturer explains that a city can reduce energy use through better insulation, efficient lighting and improved public transport. The largest savings may take several years to appear.",
+      "transcript": "A short information session about food production will take place on Thursday at 9:15 in the library room. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Name one method of reducing city energy use.",
-          "answer": "Better insulation / efficient lighting / improved public transport"
+          "q": "Where will the information session take place?",
+          "answer": "library room"
         },
         {
-          "q": "When may the largest savings appear?",
-          "answer": "Over several years"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with food production?",
+        "Has food production changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to food production that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving food production?",
+        "How might food production develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "resource",
-        "meaning": "a useful supply or asset",
-        "collocation": "natural resources",
-        "example": "Write your own sentence using “resource” and the collocation “natural resources”."
+        "word": "likely",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "accessible",
-        "meaning": "easy to reach, use or understand",
-        "collocation": "make education accessible",
-        "example": "Write your own sentence using “accessible” and the collocation “make education accessible”."
+        "word": "unlikely",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "facilitate",
-        "meaning": "to make an action easier",
-        "collocation": "facilitate communication",
-        "example": "Write your own sentence using “facilitate” and the collocation “facilitate communication”."
+        "word": "significant",
+        "meaning": "large or important enough to matter",
+        "collocation": "a significant increase",
+        "example": "Write your own sentence using “significant” and the collocation “a significant increase”."
       }
     ]
   },
@@ -2482,7 +2482,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Process diagram",
-      "data": "A paper recycling process has five stages: used paper is collected, sorted, mixed with water, cleaned, and pressed into new sheets.",
+      "data": "A paper recycling process has five stages: used paper is collected, sorted, mixed with water, cleaned, and pressed into new sheets. The figures relate specifically to university research.",
       "prompt": "Describe the process from collection to the finished product.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -2492,8 +2492,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Discuss both views",
-      "prompt": "Some people think governments should invest more in public transport, while others prefer spending on roads. Discuss both views and give your opinion.",
+      "type": "Opinion",
+      "prompt": "To what extent do you agree or disagree that individuals, rather than governments, should take primary responsibility for improving university research?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -2503,48 +2503,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The workshop will begin at 9:15 on Thursday in the science building. Participants should register at the front desk and collect a blue folder. The afternoon session has been moved to Room 18.",
+      "transcript": "A short information session about university research will take place on Friday at 10:45 in the main hall. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "What time does the workshop begin?",
-          "answer": "9:15"
+          "q": "Where will the information session take place?",
+          "answer": "main hall"
         },
         {
-          "q": "Which room is used for the afternoon session?",
-          "answer": "Room 18"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with university research?",
+        "Has university research changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to university research that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving university research?",
+        "How might university research develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "detrimental",
-        "meaning": "causing harm or damage",
-        "collocation": "a detrimental effect",
-        "example": "Write your own sentence using “detrimental” and the collocation “a detrimental effect”."
+        "word": "although",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "significant",
-        "meaning": "large or important enough to matter",
-        "collocation": "a significant increase",
-        "example": "Write your own sentence using “significant” and the collocation “a significant increase”."
+        "word": "despite",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "fluctuate",
-        "meaning": "to rise and fall",
-        "collocation": "prices fluctuate",
-        "example": "Write your own sentence using “fluctuate” and the collocation “prices fluctuate”."
+        "word": "therefore",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -2580,7 +2580,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Maps",
-      "data": "In 2000, a town square contained a car park, a small shop and a narrow footpath. By 2025, the car park had become a garden, the shop had expanded, and a cycle path had been added.",
+      "data": "In 2000, a town square contained a car park, a small shop and a narrow footpath. By 2025, the car park had become a garden, the shop had expanded, and a cycle path had been added. The figures relate specifically to city planning.",
       "prompt": "Summarise the main changes and compare the two maps.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -2591,7 +2591,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Advantages and disadvantages",
-      "prompt": "An increasing number of people use online services instead of visiting shops and offices. What are the advantages and disadvantages?",
+      "prompt": "What are the main advantages and disadvantages of recent changes in city planning?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -2601,48 +2601,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The community meeting takes place at Greenfield Centre. Doors open at 6:30, and the presentation starts fifteen minutes later. Visitors can park behind the building, but spaces are limited.",
+      "transcript": "A short information session about city planning will take place on Saturday at 11:15 in the science building. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where is the meeting?",
-          "answer": "Greenfield Centre"
+          "q": "Where will the information session take place?",
+          "answer": "science building"
         },
         {
-          "q": "When does the presentation start?",
-          "answer": "6:45"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with city planning?",
+        "Has city planning changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to city planning that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving city planning?",
+        "How might city planning develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "proportion",
-        "meaning": "a part or share of a whole",
-        "collocation": "a large proportion",
-        "example": "Write your own sentence using “proportion” and the collocation “a large proportion”."
+        "word": "essential",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "whereas",
-        "meaning": "used to contrast two facts",
-        "collocation": "whereas the other group fell",
-        "example": "Write your own sentence using “whereas” and the collocation “whereas the other group fell”."
+        "word": "relevant",
+        "meaning": "closely connected to the topic",
+        "collocation": "relevant information",
+        "example": "Write your own sentence using “relevant” and the collocation “relevant information”."
       },
       {
-        "word": "respectively",
-        "meaning": "in the same order mentioned",
-        "collocation": "20 and 30, respectively",
-        "example": "Write your own sentence using “respectively” and the collocation “20 and 30, respectively”."
+        "word": "specific",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -2678,7 +2678,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Mixed charts",
-      "data": "A bar chart shows annual visitors to three centres in 2020 and 2025 (A 30/42 thousand; B 45/40 thousand; C 20/35 thousand). A pie chart shows 2025 purposes: study 40%, leisure 35%, research 25%.",
+      "data": "A bar chart shows annual visitors to three centres in 2020 and 2025 (A 30/42 thousand; B 45/40 thousand; C 20/35 thousand). A pie chart shows 2025 purposes: study 40%, leisure 35%, research 25%. The figures relate specifically to household energy.",
       "prompt": "Summarise the information and highlight key comparisons.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -2689,7 +2689,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Problems and solutions",
-      "prompt": "Many cities produce more household waste than their current systems can manage. What problems does this cause, and what solutions are possible?",
+      "prompt": "What problems can arise from changes in household energy, and what practical solutions could address them?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -2699,48 +2699,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The speaker compared three approaches: interviews, online questionnaires and direct observation. The online questionnaire collected the largest number of responses, while interviews provided the most detailed comments.",
+      "transcript": "A short information session about household energy will take place on Sunday at 12:45 in the community centre. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Which method collected the most responses?",
-          "answer": "Online questionnaires"
+          "q": "Where will the information session take place?",
+          "answer": "community centre"
         },
         {
-          "q": "Which method provided the most detailed comments?",
-          "answer": "Interviews"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with household energy?",
+        "Has household energy changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to household energy that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving household energy?",
+        "How might household energy develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "illustrate",
-        "meaning": "to explain by showing an example",
-        "collocation": "illustrate a trend",
-        "example": "Write your own sentence using “illustrate” and the collocation “illustrate a trend”."
+        "word": "precise",
+        "meaning": "exact and accurate",
+        "collocation": "precise measurements",
+        "example": "Write your own sentence using “precise” and the collocation “precise measurements”."
       },
       {
-        "word": "demonstrate",
-        "meaning": "to show clearly",
-        "collocation": "demonstrate a pattern",
-        "example": "Write your own sentence using “demonstrate” and the collocation “demonstrate a pattern”."
+        "word": "accurate",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "outweigh",
-        "meaning": "to be more important than",
-        "collocation": "benefits outweigh costs",
-        "example": "Write your own sentence using “outweigh” and the collocation “benefits outweigh costs”."
+        "word": "consistent",
+        "meaning": "happening in the same reliable way over time",
+        "collocation": "consistent performance",
+        "example": "Write your own sentence using consistent performance."
       }
     ]
   },
@@ -2776,7 +2776,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Line graph",
-      "data": "A line graph shows participation in a reading club: 2019 24%, 2020 31%, 2021 29%, 2022 38%, 2023 46%.",
+      "data": "A line graph shows participation in a reading club: 2019 24%, 2020 31%, 2021 29%, 2022 38%, 2023 46%. The figures relate specifically to digital banking.",
       "prompt": "Summarise the main trends and compare key years.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -2787,7 +2787,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Two-part question",
-      "prompt": "More young adults are moving to large cities. Why is this happening, and what effects can it have on communities?",
+      "prompt": "Why has digital banking become increasingly important, and what effects might this have on society?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -2797,48 +2797,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "From the main entrance, walk straight past reception and turn right at the stairs. The language laboratory is on the second floor, opposite the computer room.",
+      "transcript": "A short information session about digital banking will take place on Monday at 13:15 in the north wing. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where should visitors turn?",
-          "answer": "Right at the stairs"
+          "q": "Where will the information session take place?",
+          "answer": "north wing"
         },
         {
-          "q": "What is opposite the computer room?",
-          "answer": "The language laboratory"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with digital banking?",
+        "Has digital banking changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to digital banking that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving digital banking?",
+        "How might digital banking develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "allocate",
-        "meaning": "to distribute for a purpose",
-        "collocation": "allocate resources",
-        "example": "Write your own sentence using “allocate” and the collocation “allocate resources”."
+        "word": "interpret",
+        "meaning": "to explain the meaning of",
+        "collocation": "interpret the results",
+        "example": "Write your own sentence using “interpret” and the collocation “interpret the results”."
       },
       {
-        "word": "consequence",
-        "meaning": "a result of an action",
-        "collocation": "a serious consequence",
-        "example": "Write your own sentence using “consequence” and the collocation “a serious consequence”."
+        "word": "compare",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "address",
-        "meaning": "to deal with a problem",
-        "collocation": "address the issue",
-        "example": "Write your own sentence using “address” and the collocation “address the issue”."
+        "word": "illustrate",
+        "meaning": "to explain by showing an example",
+        "collocation": "illustrate a trend",
+        "example": "Write your own sentence using “illustrate” and the collocation “illustrate a trend”."
       }
     ]
   },
@@ -2874,7 +2874,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Bar chart",
-      "data": "A bar chart compares weekly visits to four facilities: library 420, sports centre 610, museum 280, community hall 350.",
+      "data": "A bar chart compares weekly visits to four facilities: library 420, sports centre 610, museum 280, community hall 350. The figures relate specifically to cultural festivals.",
       "prompt": "Summarise the main features and make relevant comparisons.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -2885,7 +2885,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Positive or negative development",
-      "prompt": "Working and studying remotely has become more common. Is this a positive or negative development?",
+      "prompt": "Some people see recent developments in cultural festivals as positive, while others are concerned about them. Is this a positive or negative development?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -2895,48 +2895,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The lecturer explains that a city can reduce energy use through better insulation, efficient lighting and improved public transport. The largest savings may take several years to appear.",
+      "transcript": "A short information session about cultural festivals will take place on Tuesday at 14:45 in the library room. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Name one method of reducing city energy use.",
-          "answer": "Better insulation / efficient lighting / improved public transport"
+          "q": "Where will the information session take place?",
+          "answer": "library room"
         },
         {
-          "q": "When may the largest savings appear?",
-          "answer": "Over several years"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with cultural festivals?",
+        "Has cultural festivals changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to cultural festivals that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving cultural festivals?",
+        "How might cultural festivals develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "resolve",
-        "meaning": "to solve a difficulty",
-        "collocation": "resolve a problem",
-        "example": "Write your own sentence using “resolve” and the collocation “resolve a problem”."
+        "word": "adapt",
+        "meaning": "to change to suit a situation",
+        "collocation": "adapt to change",
+        "example": "Write your own sentence using “adapt” and the collocation “adapt to change”."
       },
       {
-        "word": "sequence",
-        "meaning": "the order of events",
-        "collocation": "a sequence of stages",
-        "example": "Write your own sentence using “sequence” and the collocation “a sequence of stages”."
+        "word": "require",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "subsequent",
-        "meaning": "happening afterwards",
-        "collocation": "subsequent changes",
-        "example": "Write your own sentence using “subsequent” and the collocation “subsequent changes”."
+        "word": "involve",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -2972,7 +2972,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Pie charts",
-      "data": "Two pie charts compare household budgets in 2010 and 2025: housing 28%/36%, food 27%/19%, transport 15%/21%, other 30%/24%.",
+      "data": "Two pie charts compare household budgets in 2010 and 2025: housing 28%/36%, food 27%/19%, transport 15%/21%, other 30%/24%. The figures relate specifically to rural development.",
       "prompt": "Summarise the changes and compare the categories.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -2982,8 +2982,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Opinion",
-      "prompt": "Some people believe that schools should teach practical life skills in addition to academic subjects. To what extent do you agree or disagree?",
+      "type": "Discuss both views",
+      "prompt": "Some people argue that rural development should receive greater public investment, while others believe funding should be directed elsewhere. Discuss both views and give your opinion.",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -2993,48 +2993,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The workshop will begin at 9:15 on Thursday in the science building. Participants should register at the front desk and collect a blue folder. The afternoon session has been moved to Room 18.",
+      "transcript": "A short information session about rural development will take place on Wednesday at 15:15 in the main hall. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "What time does the workshop begin?",
-          "answer": "9:15"
+          "q": "Where will the information session take place?",
+          "answer": "main hall"
         },
         {
-          "q": "Which room is used for the afternoon session?",
-          "answer": "Room 18"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with rural development?",
+        "Has rural development changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to rural development that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving rural development?",
+        "How might rural development develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "transform",
-        "meaning": "to change significantly",
-        "collocation": "transform an area",
-        "example": "Write your own sentence using “transform” and the collocation “transform an area”."
+        "word": "access",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "residential",
-        "meaning": "used for people to live in",
-        "collocation": "residential buildings",
-        "example": "Write your own sentence using “residential” and the collocation “residential buildings”."
+        "word": "opportunity",
+        "meaning": "a chance to do something",
+        "collocation": "equal opportunity",
+        "example": "Write your own sentence using “opportunity” and the collocation “equal opportunity”."
       },
       {
-        "word": "evidence",
-        "meaning": "information supporting a claim",
-        "collocation": "provide evidence",
-        "example": "Write your own sentence using “evidence” and the collocation “provide evidence”."
+        "word": "challenge",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -3070,7 +3070,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Table",
-      "data": "A table shows average weekly study hours: Group A 12, Group B 16, Group C 14, Group D 9.",
+      "data": "A table shows average weekly study hours: Group A 12, Group B 16, Group C 14, Group D 9. The figures relate specifically to international travel.",
       "prompt": "Select the key information and compare the groups.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -3080,8 +3080,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Discuss both views",
-      "prompt": "Some people think governments should invest more in public transport, while others prefer spending on roads. Discuss both views and give your opinion.",
+      "type": "Opinion",
+      "prompt": "To what extent do you agree or disagree that individuals, rather than governments, should take primary responsibility for improving international travel?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -3091,48 +3091,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The community meeting takes place at Greenfield Centre. Doors open at 6:30, and the presentation starts fifteen minutes later. Visitors can park behind the building, but spaces are limited.",
+      "transcript": "A short information session about international travel will take place on Thursday at 16:45 in the science building. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where is the meeting?",
-          "answer": "Greenfield Centre"
+          "q": "Where will the information session take place?",
+          "answer": "science building"
         },
         {
-          "q": "When does the presentation start?",
-          "answer": "6:45"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with international travel?",
+        "Has international travel changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to international travel that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving international travel?",
+        "How might international travel develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "perspective",
-        "meaning": "a way of thinking about something",
-        "collocation": "consider another perspective",
-        "example": "Write your own sentence using “perspective” and the collocation “consider another perspective”."
+        "word": "convenient",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "contrast",
-        "meaning": "a clear difference",
-        "collocation": "in contrast to",
-        "example": "Write your own sentence using “contrast” and the collocation “in contrast to”."
+        "word": "available",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "approach",
-        "meaning": "a way of doing something",
-        "collocation": "a practical approach",
-        "example": "Write your own sentence using “approach” and the collocation “a practical approach”."
+        "word": "affordable",
+        "meaning": "not too expensive",
+        "collocation": "affordable housing",
+        "example": "Write your own sentence using “affordable” and the collocation “affordable housing”."
       }
     ]
   },
@@ -3168,7 +3168,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Process diagram",
-      "data": "A paper recycling process has five stages: used paper is collected, sorted, mixed with water, cleaned, and pressed into new sheets.",
+      "data": "A paper recycling process has five stages: used paper is collected, sorted, mixed with water, cleaned, and pressed into new sheets. The figures relate specifically to social media.",
       "prompt": "Describe the process from collection to the finished product.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -3179,7 +3179,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Advantages and disadvantages",
-      "prompt": "An increasing number of people use online services instead of visiting shops and offices. What are the advantages and disadvantages?",
+      "prompt": "What are the main advantages and disadvantages of recent changes in social media?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -3189,48 +3189,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The speaker compared three approaches: interviews, online questionnaires and direct observation. The online questionnaire collected the largest number of responses, while interviews provided the most detailed comments.",
+      "transcript": "A short information session about social media will take place on Friday at 9:15 in the community centre. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Which method collected the most responses?",
-          "answer": "Online questionnaires"
+          "q": "Where will the information session take place?",
+          "answer": "community centre"
         },
         {
-          "q": "Which method provided the most detailed comments?",
-          "answer": "Interviews"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with social media?",
+        "Has social media changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to social media that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving social media?",
+        "How might social media develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "efficient",
-        "meaning": "working well without waste",
-        "collocation": "an efficient system",
-        "example": "Write your own sentence using “efficient” and the collocation “an efficient system”."
+        "word": "crucial",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "consume",
-        "meaning": "to use a resource",
-        "collocation": "consume electricity",
-        "example": "Write your own sentence using “consume” and the collocation “consume electricity”."
+        "word": "considerable",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "obtain",
-        "meaning": "to get something",
-        "collocation": "obtain information",
-        "example": "Write your own sentence using “obtain” and the collocation “obtain information”."
+        "word": "moderate",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -3266,7 +3266,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Maps",
-      "data": "In 2000, a town square contained a car park, a small shop and a narrow footpath. By 2025, the car park had become a garden, the shop had expanded, and a cycle path had been added.",
+      "data": "In 2000, a town square contained a car park, a small shop and a narrow footpath. By 2025, the car park had become a garden, the shop had expanded, and a cycle path had been added. The figures relate specifically to job training.",
       "prompt": "Summarise the main changes and compare the two maps.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -3277,7 +3277,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Problems and solutions",
-      "prompt": "Many cities produce more household waste than their current systems can manage. What problems does this cause, and what solutions are possible?",
+      "prompt": "What problems can arise from changes in job training, and what practical solutions could address them?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -3287,48 +3287,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "From the main entrance, walk straight past reception and turn right at the stairs. The language laboratory is on the second floor, opposite the computer room.",
+      "transcript": "A short information session about job training will take place on Saturday at 10:45 in the north wing. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where should visitors turn?",
-          "answer": "Right at the stairs"
+          "q": "Where will the information session take place?",
+          "answer": "north wing"
         },
         {
-          "q": "What is opposite the computer room?",
-          "answer": "The language laboratory"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with job training?",
+        "Has job training changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to job training that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving job training?",
+        "How might job training develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "maintain",
-        "meaning": "to keep at the same level",
-        "collocation": "maintain quality",
-        "example": "Write your own sentence using “maintain” and the collocation “maintain quality”."
+        "word": "trend",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "decline",
-        "meaning": "to decrease",
-        "collocation": "a gradual decline",
-        "example": "Write your own sentence using “decline” and the collocation “a gradual decline”."
+        "word": "pattern",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "dramatic",
-        "meaning": "sudden or very noticeable",
-        "collocation": "a dramatic change",
-        "example": "Write your own sentence using “dramatic” and the collocation “a dramatic change”."
+        "word": "variation",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -3364,7 +3364,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Mixed charts",
-      "data": "A bar chart shows annual visitors to three centres in 2020 and 2025 (A 30/42 thousand; B 45/40 thousand; C 20/35 thousand). A pie chart shows 2025 purposes: study 40%, leisure 35%, research 25%.",
+      "data": "A bar chart shows annual visitors to three centres in 2020 and 2025 (A 30/42 thousand; B 45/40 thousand; C 20/35 thousand). A pie chart shows 2025 purposes: study 40%, leisure 35%, research 25%. The figures relate specifically to electric vehicles.",
       "prompt": "Summarise the information and highlight key comparisons.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -3375,7 +3375,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Two-part question",
-      "prompt": "More young adults are moving to large cities. Why is this happening, and what effects can it have on communities?",
+      "prompt": "Why has electric vehicles become increasingly important, and what effects might this have on society?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -3385,48 +3385,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The lecturer explains that a city can reduce energy use through better insulation, efficient lighting and improved public transport. The largest savings may take several years to appear.",
+      "transcript": "A short information session about electric vehicles will take place on Sunday at 11:15 in the library room. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Name one method of reducing city energy use.",
-          "answer": "Better insulation / efficient lighting / improved public transport"
+          "q": "Where will the information session take place?",
+          "answer": "library room"
         },
         {
-          "q": "When may the largest savings appear?",
-          "answer": "Over several years"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with electric vehicles?",
+        "Has electric vehicles changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to electric vehicles that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving electric vehicles?",
+        "How might electric vehicles develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "approximately",
-        "meaning": "close to an exact amount",
-        "collocation": "approximately 40 percent",
-        "example": "Write your own sentence using “approximately” and the collocation “approximately 40 percent”."
+        "word": "sequence",
+        "meaning": "the order of events",
+        "collocation": "a sequence of stages",
+        "example": "Write your own sentence using “sequence” and the collocation “a sequence of stages”."
       },
       {
-        "word": "relevant",
-        "meaning": "closely connected to the topic",
-        "collocation": "relevant information",
-        "example": "Write your own sentence using “relevant” and the collocation “relevant information”."
+        "word": "convert",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "precise",
-        "meaning": "exact and accurate",
-        "collocation": "precise measurements",
-        "example": "Write your own sentence using “precise” and the collocation “precise measurements”."
+        "word": "distribute",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -3462,7 +3462,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Line graph",
-      "data": "A line graph shows participation in a reading club: 2019 24%, 2020 31%, 2021 29%, 2022 38%, 2023 46%.",
+      "data": "A line graph shows participation in a reading club: 2019 24%, 2020 31%, 2021 29%, 2022 38%, 2023 46%. The figures relate specifically to coastal protection.",
       "prompt": "Summarise the main trends and compare key years.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -3473,7 +3473,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Positive or negative development",
-      "prompt": "Working and studying remotely has become more common. Is this a positive or negative development?",
+      "prompt": "Some people see recent developments in coastal protection as positive, while others are concerned about them. Is this a positive or negative development?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -3483,48 +3483,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The workshop will begin at 9:15 on Thursday in the science building. Participants should register at the front desk and collect a blue folder. The afternoon session has been moved to Room 18.",
+      "transcript": "A short information session about coastal protection will take place on Monday at 12:45 in the main hall. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "What time does the workshop begin?",
-          "answer": "9:15"
+          "q": "Where will the information session take place?",
+          "answer": "main hall"
         },
         {
-          "q": "Which room is used for the afternoon session?",
-          "answer": "Room 18"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with coastal protection?",
+        "Has coastal protection changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to coastal protection that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving coastal protection?",
+        "How might coastal protection develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "interpret",
-        "meaning": "to explain the meaning of",
-        "collocation": "interpret the results",
-        "example": "Write your own sentence using “interpret” and the collocation “interpret the results”."
+        "word": "environmental",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "adapt",
-        "meaning": "to change to suit a situation",
-        "collocation": "adapt to change",
-        "example": "Write your own sentence using “adapt” and the collocation “adapt to change”."
+        "word": "educational",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "opportunity",
-        "meaning": "a chance to do something",
-        "collocation": "equal opportunity",
-        "example": "Write your own sentence using “opportunity” and the collocation “equal opportunity”."
+        "word": "economic",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -3560,7 +3560,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Bar chart",
-      "data": "A bar chart compares weekly visits to four facilities: library 420, sports centre 610, museum 280, community hall 350.",
+      "data": "A bar chart compares weekly visits to four facilities: library 420, sports centre 610, museum 280, community hall 350. The figures relate specifically to historic buildings.",
       "prompt": "Summarise the main features and make relevant comparisons.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -3570,8 +3570,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Opinion",
-      "prompt": "Some people believe that schools should teach practical life skills in addition to academic subjects. To what extent do you agree or disagree?",
+      "type": "Discuss both views",
+      "prompt": "Some people argue that historic buildings should receive greater public investment, while others believe funding should be directed elsewhere. Discuss both views and give your opinion.",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -3581,37 +3581,31 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The community meeting takes place at Greenfield Centre. Doors open at 6:30, and the presentation starts fifteen minutes later. Visitors can park behind the building, but spaces are limited.",
+      "transcript": "A short information session about historic buildings will take place on Tuesday at 13:15 in the science building. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where is the meeting?",
-          "answer": "Greenfield Centre"
+          "q": "Where will the information session take place?",
+          "answer": "science building"
         },
         {
-          "q": "When does the presentation start?",
-          "answer": "6:45"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with historic buildings?",
+        "Has historic buildings changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to historic buildings that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving historic buildings?",
+        "How might historic buildings develop over the next twenty years?"
       ]
     },
     "vocabulary": [
-      {
-        "word": "affordable",
-        "meaning": "not too expensive",
-        "collocation": "affordable housing",
-        "example": "Write your own sentence using “affordable” and the collocation “affordable housing”."
-      },
       {
         "word": "sustainable",
         "meaning": "able to continue long term",
@@ -3623,6 +3617,12 @@ window.IELTS_COURSE = [
         "meaning": "having a positive effect",
         "collocation": "beneficial outcomes",
         "example": "Write your own sentence using “beneficial” and the collocation “beneficial outcomes”."
+      },
+      {
+        "word": "harmful",
+        "meaning": "causing damage",
+        "collocation": "harmful effects",
+        "example": "Write your own sentence using “harmful” and the collocation “harmful effects”."
       }
     ]
   },
@@ -3658,7 +3658,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Pie charts",
-      "data": "Two pie charts compare household budgets in 2010 and 2025: housing 28%/36%, food 27%/19%, transport 15%/21%, other 30%/24%.",
+      "data": "Two pie charts compare household budgets in 2010 and 2025: housing 28%/36%, food 27%/19%, transport 15%/21%, other 30%/24%. The figures relate specifically to public art.",
       "prompt": "Summarise the changes and compare the categories.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -3668,8 +3668,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Discuss both views",
-      "prompt": "Some people think governments should invest more in public transport, while others prefer spending on roads. Discuss both views and give your opinion.",
+      "type": "Opinion",
+      "prompt": "To what extent do you agree or disagree that individuals, rather than governments, should take primary responsibility for improving public art?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -3679,42 +3679,42 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The speaker compared three approaches: interviews, online questionnaires and direct observation. The online questionnaire collected the largest number of responses, while interviews provided the most detailed comments.",
+      "transcript": "A short information session about public art will take place on Wednesday at 14:45 in the community centre. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Which method collected the most responses?",
-          "answer": "Online questionnaires"
+          "q": "Where will the information session take place?",
+          "answer": "community centre"
         },
         {
-          "q": "Which method provided the most detailed comments?",
-          "answer": "Interviews"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with public art?",
+        "Has public art changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to public art that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving public art?",
+        "How might public art develop over the next twenty years?"
       ]
     },
     "vocabulary": [
-      {
-        "word": "harmful",
-        "meaning": "causing damage",
-        "collocation": "harmful effects",
-        "example": "Write your own sentence using “harmful” and the collocation “harmful effects”."
-      },
       {
         "word": "priority",
         "meaning": "something more important than others",
         "collocation": "a top priority",
         "example": "Write your own sentence using “priority” and the collocation “a top priority”."
+      },
+      {
+        "word": "factor",
+        "meaning": "one element affecting a result",
+        "collocation": "a key factor",
+        "example": "Write your own sentence using “factor” and the collocation “a key factor”."
       },
       {
         "word": "outcome",
@@ -3756,7 +3756,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Table",
-      "data": "A table shows average weekly study hours: Group A 12, Group B 16, Group C 14, Group D 9.",
+      "data": "A table shows average weekly study hours: Group A 12, Group B 16, Group C 14, Group D 9. The figures relate specifically to school uniforms.",
       "prompt": "Select the key information and compare the groups.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -3767,7 +3767,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Advantages and disadvantages",
-      "prompt": "An increasing number of people use online services instead of visiting shops and offices. What are the advantages and disadvantages?",
+      "prompt": "What are the main advantages and disadvantages of recent changes in school uniforms?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -3777,28 +3777,28 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "From the main entrance, walk straight past reception and turn right at the stairs. The language laboratory is on the second floor, opposite the computer room.",
+      "transcript": "A short information session about school uniforms will take place on Thursday at 15:15 in the north wing. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where should visitors turn?",
-          "answer": "Right at the stairs"
+          "q": "Where will the information session take place?",
+          "answer": "north wing"
         },
         {
-          "q": "What is opposite the computer room?",
-          "answer": "The language laboratory"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with school uniforms?",
+        "Has school uniforms changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to school uniforms that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving school uniforms?",
+        "How might school uniforms develop over the next twenty years?"
       ]
     },
     "vocabulary": [
@@ -3809,16 +3809,16 @@ window.IELTS_COURSE = [
         "example": "Write your own sentence using “persuade” and the collocation “persuade the audience”."
       },
       {
+        "word": "argue",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
+      },
+      {
         "word": "acknowledge",
         "meaning": "to accept or recognise",
         "collocation": "acknowledge a concern",
         "example": "Write your own sentence using “acknowledge” and the collocation “acknowledge a concern”."
-      },
-      {
-        "word": "implication",
-        "meaning": "a possible effect or meaning",
-        "collocation": "long-term implications",
-        "example": "Write your own sentence using “implication” and the collocation “long-term implications”."
       }
     ]
   },
@@ -3854,7 +3854,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Process diagram",
-      "data": "A paper recycling process has five stages: used paper is collected, sorted, mixed with water, cleaned, and pressed into new sheets.",
+      "data": "A paper recycling process has five stages: used paper is collected, sorted, mixed with water, cleaned, and pressed into new sheets. The figures relate specifically to online journalism.",
       "prompt": "Describe the process from collection to the finished product.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -3865,7 +3865,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Problems and solutions",
-      "prompt": "Many cities produce more household waste than their current systems can manage. What problems does this cause, and what solutions are possible?",
+      "prompt": "What problems can arise from changes in online journalism, and what practical solutions could address them?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -3875,48 +3875,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The lecturer explains that a city can reduce energy use through better insulation, efficient lighting and improved public transport. The largest savings may take several years to appear.",
+      "transcript": "A short information session about online journalism will take place on Friday at 16:45 in the library room. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Name one method of reducing city energy use.",
-          "answer": "Better insulation / efficient lighting / improved public transport"
+          "q": "Where will the information session take place?",
+          "answer": "library room"
         },
         {
-          "q": "When may the largest savings appear?",
-          "answer": "Over several years"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with online journalism?",
+        "Has online journalism changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to online journalism that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving online journalism?",
+        "How might online journalism develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "measure",
-        "meaning": "an action taken to achieve a goal",
-        "collocation": "introduce a measure",
-        "example": "Write your own sentence using “measure” and the collocation “introduce a measure”."
+        "word": "assumption",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "prevent",
-        "meaning": "to stop something happening",
-        "collocation": "prevent pollution",
-        "example": "Write your own sentence using “prevent” and the collocation “prevent pollution”."
+        "word": "implication",
+        "meaning": "a possible effect or meaning",
+        "collocation": "long-term implications",
+        "example": "Write your own sentence using “implication” and the collocation “long-term implications”."
       },
       {
-        "word": "reveal",
-        "meaning": "to make something known",
-        "collocation": "the results reveal",
-        "example": "Write your own sentence using “reveal” and the collocation “the results reveal”."
+        "word": "issue",
+        "meaning": "an important subject or problem",
+        "collocation": "a social issue",
+        "example": "Write your own sentence using “issue” and the collocation “a social issue”."
       }
     ]
   },
@@ -3952,7 +3952,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Maps",
-      "data": "In 2000, a town square contained a car park, a small shop and a narrow footpath. By 2025, the car park had become a garden, the shop had expanded, and a cycle path had been added.",
+      "data": "In 2000, a town square contained a car park, a small shop and a narrow footpath. By 2025, the car park had become a garden, the shop had expanded, and a cycle path had been added. The figures relate specifically to family businesses.",
       "prompt": "Summarise the main changes and compare the two maps.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -3963,7 +3963,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Two-part question",
-      "prompt": "More young adults are moving to large cities. Why is this happening, and what effects can it have on communities?",
+      "prompt": "Why has family businesses become increasingly important, and what effects might this have on society?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -3973,48 +3973,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The workshop will begin at 9:15 on Thursday in the science building. Participants should register at the front desk and collect a blue folder. The afternoon session has been moved to Room 18.",
+      "transcript": "A short information session about family businesses will take place on Saturday at 9:15 in the main hall. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "What time does the workshop begin?",
-          "answer": "9:15"
+          "q": "Where will the information session take place?",
+          "answer": "main hall"
         },
         {
-          "q": "Which room is used for the afternoon session?",
-          "answer": "Room 18"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with family businesses?",
+        "Has family businesses changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to family businesses that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving family businesses?",
+        "How might family businesses develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "reliable",
-        "meaning": "able to be trusted",
-        "collocation": "reliable information",
-        "example": "Write your own sentence using “reliable” and the collocation “reliable information”."
+        "word": "solution",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "widespread",
-        "meaning": "existing in many places",
-        "collocation": "widespread use",
-        "example": "Write your own sentence using “widespread” and the collocation “widespread use”."
+        "word": "measure",
+        "meaning": "an action taken to achieve a goal",
+        "collocation": "introduce a measure",
+        "example": "Write your own sentence using “measure” and the collocation “introduce a measure”."
       },
       {
-        "word": "nevertheless",
-        "meaning": "despite what was just said",
-        "collocation": "nevertheless, it continued",
-        "example": "Write your own sentence using “nevertheless” and the collocation “nevertheless, it continued”."
+        "word": "prevent",
+        "meaning": "to stop something happening",
+        "collocation": "prevent pollution",
+        "example": "Write your own sentence using “prevent” and the collocation “prevent pollution”."
       }
     ]
   },
@@ -4050,7 +4050,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Mixed charts",
-      "data": "A bar chart shows annual visitors to three centres in 2020 and 2025 (A 30/42 thousand; B 45/40 thousand; C 20/35 thousand). A pie chart shows 2025 purposes: study 40%, leisure 35%, research 25%.",
+      "data": "A bar chart shows annual visitors to three centres in 2020 and 2025 (A 30/42 thousand; B 45/40 thousand; C 20/35 thousand). A pie chart shows 2025 purposes: study 40%, leisure 35%, research 25%. The figures relate specifically to scientific discovery.",
       "prompt": "Summarise the information and highlight key comparisons.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -4061,7 +4061,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Positive or negative development",
-      "prompt": "Working and studying remotely has become more common. Is this a positive or negative development?",
+      "prompt": "Some people see recent developments in scientific discovery as positive, while others are concerned about them. Is this a positive or negative development?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -4071,48 +4071,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The community meeting takes place at Greenfield Centre. Doors open at 6:30, and the presentation starts fifteen minutes later. Visitors can park behind the building, but spaces are limited.",
+      "transcript": "A short information session about scientific discovery will take place on Sunday at 10:45 in the science building. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where is the meeting?",
-          "answer": "Greenfield Centre"
+          "q": "Where will the information session take place?",
+          "answer": "science building"
         },
         {
-          "q": "When does the presentation start?",
-          "answer": "6:45"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with scientific discovery?",
+        "Has scientific discovery changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to scientific discovery that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving scientific discovery?",
+        "How might scientific discovery develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "consequently",
-        "meaning": "as a result",
-        "collocation": "consequently, costs fell",
-        "example": "Write your own sentence using “consequently” and the collocation “consequently, costs fell”."
+        "word": "establish",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "coherent",
-        "meaning": "logical and well organised",
-        "collocation": "a coherent argument",
-        "example": "Write your own sentence using “coherent” and the collocation “a coherent argument”."
+        "word": "indicate",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "adequate",
-        "meaning": "enough for a purpose",
-        "collocation": "adequate preparation",
-        "example": "Write your own sentence using “adequate” and the collocation “adequate preparation”."
+        "word": "reveal",
+        "meaning": "to make something known",
+        "collocation": "the results reveal",
+        "example": "Write your own sentence using “reveal” and the collocation “the results reveal”."
       }
     ]
   },
@@ -4148,7 +4148,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Line graph",
-      "data": "A line graph shows participation in a reading club: 2019 24%, 2020 31%, 2021 29%, 2022 38%, 2023 46%.",
+      "data": "A line graph shows participation in a reading club: 2019 24%, 2020 31%, 2021 29%, 2022 38%, 2023 46%. The figures relate specifically to community gardens.",
       "prompt": "Summarise the main trends and compare key years.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -4158,8 +4158,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Opinion",
-      "prompt": "Some people believe that schools should teach practical life skills in addition to academic subjects. To what extent do you agree or disagree?",
+      "type": "Discuss both views",
+      "prompt": "Some people argue that community gardens should receive greater public investment, while others believe funding should be directed elsewhere. Discuss both views and give your opinion.",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -4169,48 +4169,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The speaker compared three approaches: interviews, online questionnaires and direct observation. The online questionnaire collected the largest number of responses, while interviews provided the most detailed comments.",
+      "transcript": "A short information session about community gardens will take place on Monday at 11:15 in the community centre. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Which method collected the most responses?",
-          "answer": "Online questionnaires"
+          "q": "Where will the information session take place?",
+          "answer": "community centre"
         },
         {
-          "q": "Which method provided the most detailed comments?",
-          "answer": "Interviews"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with community gardens?",
+        "Has community gardens changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to community gardens that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving community gardens?",
+        "How might community gardens develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "substantial",
-        "meaning": "large in amount or degree",
-        "collocation": "a substantial rise",
-        "example": "Write your own sentence using “substantial” and the collocation “a substantial rise”."
+        "word": "reliable",
+        "meaning": "able to be trusted",
+        "collocation": "reliable information",
+        "example": "Write your own sentence using “reliable” and the collocation “reliable information”."
       },
       {
-        "word": "marginal",
-        "meaning": "small or slight",
-        "collocation": "a marginal increase",
-        "example": "Write your own sentence using “marginal” and the collocation “a marginal increase”."
+        "word": "relevant",
+        "meaning": "closely connected to the topic",
+        "collocation": "relevant information",
+        "example": "Write your own sentence using “relevant” and the collocation “relevant information”."
       },
       {
-        "word": "generate",
-        "meaning": "to produce",
-        "collocation": "generate electricity",
-        "example": "Write your own sentence using “generate” and the collocation “generate electricity”."
+        "word": "convincing",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -4246,7 +4246,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Bar chart",
-      "data": "A bar chart compares weekly visits to four facilities: library 420, sports centre 610, museum 280, community hall 350.",
+      "data": "A bar chart compares weekly visits to four facilities: library 420, sports centre 610, museum 280, community hall 350. The figures relate specifically to traffic reduction.",
       "prompt": "Summarise the main features and make relevant comparisons.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -4256,8 +4256,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Discuss both views",
-      "prompt": "Some people think governments should invest more in public transport, while others prefer spending on roads. Discuss both views and give your opinion.",
+      "type": "Opinion",
+      "prompt": "To what extent do you agree or disagree that individuals, rather than governments, should take primary responsibility for improving traffic reduction?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -4267,48 +4267,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "From the main entrance, walk straight past reception and turn right at the stairs. The language laboratory is on the second floor, opposite the computer room.",
+      "transcript": "A short information session about traffic reduction will take place on Tuesday at 12:45 in the north wing. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where should visitors turn?",
-          "answer": "Right at the stairs"
+          "q": "Where will the information session take place?",
+          "answer": "north wing"
         },
         {
-          "q": "What is opposite the computer room?",
-          "answer": "The language laboratory"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with traffic reduction?",
+        "Has traffic reduction changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to traffic reduction that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving traffic reduction?",
+        "How might traffic reduction develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "influence",
-        "meaning": "to affect something",
-        "collocation": "influence behaviour",
-        "example": "Write your own sentence using “influence” and the collocation “influence behaviour”."
+        "word": "complex",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "mitigate",
-        "meaning": "to make something less harmful",
-        "collocation": "mitigate the effects",
-        "example": "Write your own sentence using “mitigate” and the collocation “mitigate the effects”."
+        "word": "widespread",
+        "meaning": "existing in many places",
+        "collocation": "widespread use",
+        "example": "Write your own sentence using “widespread” and the collocation “widespread use”."
       },
       {
-        "word": "enhance",
-        "meaning": "to improve or increase",
-        "collocation": "enhance performance",
-        "example": "Write your own sentence using “enhance” and the collocation “enhance performance”."
+        "word": "increasingly",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -4344,7 +4344,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Pie charts",
-      "data": "Two pie charts compare household budgets in 2010 and 2025: housing 28%/36%, food 27%/19%, transport 15%/21%, other 30%/24%.",
+      "data": "Two pie charts compare household budgets in 2010 and 2025: housing 28%/36%, food 27%/19%, transport 15%/21%, other 30%/24%. The figures relate specifically to consumer choices.",
       "prompt": "Summarise the changes and compare the categories.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -4355,7 +4355,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Advantages and disadvantages",
-      "prompt": "An increasing number of people use online services instead of visiting shops and offices. What are the advantages and disadvantages?",
+      "prompt": "What are the main advantages and disadvantages of recent changes in consumer choices?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -4365,48 +4365,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The lecturer explains that a city can reduce energy use through better insulation, efficient lighting and improved public transport. The largest savings may take several years to appear.",
+      "transcript": "A short information session about consumer choices will take place on Wednesday at 13:15 in the library room. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Name one method of reducing city energy use.",
-          "answer": "Better insulation / efficient lighting / improved public transport"
+          "q": "Where will the information session take place?",
+          "answer": "library room"
         },
         {
-          "q": "When may the largest savings appear?",
-          "answer": "Over several years"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with consumer choices?",
+        "Has consumer choices changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to consumer choices that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving consumer choices?",
+        "How might consumer choices develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "undermine",
-        "meaning": "to weaken",
-        "collocation": "undermine confidence",
-        "example": "Write your own sentence using “undermine” and the collocation “undermine confidence”."
+        "word": "nevertheless",
+        "meaning": "despite what was just said",
+        "collocation": "nevertheless, it continued",
+        "example": "Write your own sentence using “nevertheless” and the collocation “nevertheless, it continued”."
       },
       {
-        "word": "implement",
-        "meaning": "to put a plan into action",
-        "collocation": "implement a policy",
-        "example": "Write your own sentence using “implement” and the collocation “implement a policy”."
+        "word": "furthermore",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "promote",
-        "meaning": "to encourage or support",
-        "collocation": "promote healthy habits",
-        "example": "Write your own sentence using “promote” and the collocation “promote healthy habits”."
+        "word": "consequently",
+        "meaning": "as a result",
+        "collocation": "consequently, costs fell",
+        "example": "Write your own sentence using “consequently” and the collocation “consequently, costs fell”."
       }
     ]
   },
@@ -4442,7 +4442,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Table",
-      "data": "A table shows average weekly study hours: Group A 12, Group B 16, Group C 14, Group D 9.",
+      "data": "A table shows average weekly study hours: Group A 12, Group B 16, Group C 14, Group D 9. The figures relate specifically to waste management.",
       "prompt": "Select the key information and compare the groups.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -4453,7 +4453,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Problems and solutions",
-      "prompt": "Many cities produce more household waste than their current systems can manage. What problems does this cause, and what solutions are possible?",
+      "prompt": "What problems can arise from changes in waste management, and what practical solutions could address them?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -4463,48 +4463,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The workshop will begin at 9:15 on Thursday in the science building. Participants should register at the front desk and collect a blue folder. The afternoon session has been moved to Room 18.",
+      "transcript": "A short information session about waste management will take place on Thursday at 14:45 in the main hall. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "What time does the workshop begin?",
-          "answer": "9:15"
+          "q": "Where will the information session take place?",
+          "answer": "main hall"
         },
         {
-          "q": "Which room is used for the afternoon session?",
-          "answer": "Room 18"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with waste management?",
+        "Has waste management changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to waste management that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving waste management?",
+        "How might waste management develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "restrict",
-        "meaning": "to limit",
-        "collocation": "restrict access",
-        "example": "Write your own sentence using “restrict” and the collocation “restrict access”."
+        "word": "whereas",
+        "meaning": "used to contrast two facts",
+        "collocation": "whereas the other group fell",
+        "example": "Write your own sentence using “whereas” and the collocation “whereas the other group fell”."
       },
       {
-        "word": "infrastructure",
-        "meaning": "basic systems and facilities",
-        "collocation": "transport infrastructure",
-        "example": "Write your own sentence using “infrastructure” and the collocation “transport infrastructure”."
+        "word": "therefore",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "urbanisation",
-        "meaning": "growth of towns and cities",
-        "collocation": "rapid urbanisation",
-        "example": "Write your own sentence using “urbanisation” and the collocation “rapid urbanisation”."
+        "word": "despite",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -4540,7 +4540,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Process diagram",
-      "data": "A paper recycling process has five stages: used paper is collected, sorted, mixed with water, cleaned, and pressed into new sheets.",
+      "data": "A paper recycling process has five stages: used paper is collected, sorted, mixed with water, cleaned, and pressed into new sheets. The figures relate specifically to urban agriculture.",
       "prompt": "Describe the process from collection to the finished product.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -4551,7 +4551,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Two-part question",
-      "prompt": "More young adults are moving to large cities. Why is this happening, and what effects can it have on communities?",
+      "prompt": "Why has urban agriculture become increasingly important, and what effects might this have on society?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -4561,48 +4561,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The community meeting takes place at Greenfield Centre. Doors open at 6:30, and the presentation starts fifteen minutes later. Visitors can park behind the building, but spaces are limited.",
+      "transcript": "A short information session about urban agriculture will take place on Friday at 15:15 in the science building. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where is the meeting?",
-          "answer": "Greenfield Centre"
+          "q": "Where will the information session take place?",
+          "answer": "science building"
         },
         {
-          "q": "When does the presentation start?",
-          "answer": "6:45"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with urban agriculture?",
+        "Has urban agriculture changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to urban agriculture that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving urban agriculture?",
+        "How might urban agriculture develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "conservation",
-        "meaning": "protection of nature or resources",
-        "collocation": "wildlife conservation",
-        "example": "Write your own sentence using “conservation” and the collocation “wildlife conservation”."
+        "word": "coherent",
+        "meaning": "logical and well organised",
+        "collocation": "a coherent argument",
+        "example": "Write your own sentence using “coherent” and the collocation “a coherent argument”."
       },
       {
-        "word": "innovation",
-        "meaning": "a new idea or method",
-        "collocation": "technological innovation",
-        "example": "Write your own sentence using “innovation” and the collocation “technological innovation”."
+        "word": "fluent",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "awareness",
-        "meaning": "knowledge or understanding",
-        "collocation": "raise awareness",
-        "example": "Write your own sentence using “awareness” and the collocation “raise awareness”."
+        "word": "grammatical",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -4638,7 +4638,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Maps",
-      "data": "In 2000, a town square contained a car park, a small shop and a narrow footpath. By 2025, the car park had become a garden, the shop had expanded, and a cycle path had been added.",
+      "data": "In 2000, a town square contained a car park, a small shop and a narrow footpath. By 2025, the car park had become a garden, the shop had expanded, and a cycle path had been added. The figures relate specifically to health campaigns.",
       "prompt": "Summarise the main changes and compare the two maps.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -4649,7 +4649,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Positive or negative development",
-      "prompt": "Working and studying remotely has become more common. Is this a positive or negative development?",
+      "prompt": "Some people see recent developments in health campaigns as positive, while others are concerned about them. Is this a positive or negative development?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -4659,48 +4659,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The speaker compared three approaches: interviews, online questionnaires and direct observation. The online questionnaire collected the largest number of responses, while interviews provided the most detailed comments.",
+      "transcript": "A short information session about health campaigns will take place on Saturday at 16:45 in the community centre. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Which method collected the most responses?",
-          "answer": "Online questionnaires"
+          "q": "Where will the information session take place?",
+          "answer": "community centre"
         },
         {
-          "q": "Which method provided the most detailed comments?",
-          "answer": "Interviews"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with health campaigns?",
+        "Has health campaigns changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to health campaigns that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving health campaigns?",
+        "How might health campaigns develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "development",
-        "meaning": "growth or change over time",
-        "collocation": "economic development",
-        "example": "Write your own sentence using “development” and the collocation “economic development”."
+        "word": "adequate",
+        "meaning": "enough for a purpose",
+        "collocation": "adequate preparation",
+        "example": "Write your own sentence using “adequate” and the collocation “adequate preparation”."
       },
       {
-        "word": "contribute",
-        "meaning": "to help cause or achieve",
-        "collocation": "contribute to progress",
-        "example": "Write your own sentence using “contribute” and the collocation “contribute to progress”."
+        "word": "sufficient",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "factor",
-        "meaning": "one element affecting a result",
-        "collocation": "a key factor",
-        "example": "Write your own sentence using “factor” and the collocation “a key factor”."
+        "word": "relevant",
+        "meaning": "closely connected to the topic",
+        "collocation": "relevant information",
+        "example": "Write your own sentence using “relevant” and the collocation “relevant information”."
       }
     ]
   },
@@ -4736,7 +4736,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Mixed charts",
-      "data": "A bar chart shows annual visitors to three centres in 2020 and 2025 (A 30/42 thousand; B 45/40 thousand; C 20/35 thousand). A pie chart shows 2025 purposes: study 40%, leisure 35%, research 25%.",
+      "data": "A bar chart shows annual visitors to three centres in 2020 and 2025 (A 30/42 thousand; B 45/40 thousand; C 20/35 thousand). A pie chart shows 2025 purposes: study 40%, leisure 35%, research 25%. The figures relate specifically to water quality.",
       "prompt": "Summarise the information and highlight key comparisons.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -4746,8 +4746,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Opinion",
-      "prompt": "Some people believe that schools should teach practical life skills in addition to academic subjects. To what extent do you agree or disagree?",
+      "type": "Discuss both views",
+      "prompt": "Some people argue that water quality should receive greater public investment, while others believe funding should be directed elsewhere. Discuss both views and give your opinion.",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -4757,48 +4757,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "From the main entrance, walk straight past reception and turn right at the stairs. The language laboratory is on the second floor, opposite the computer room.",
+      "transcript": "A short information session about water quality will take place on Sunday at 9:15 in the north wing. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where should visitors turn?",
-          "answer": "Right at the stairs"
+          "q": "Where will the information session take place?",
+          "answer": "north wing"
         },
         {
-          "q": "What is opposite the computer room?",
-          "answer": "The language laboratory"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with water quality?",
+        "Has water quality changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to water quality that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving water quality?",
+        "How might water quality develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "issue",
-        "meaning": "an important subject or problem",
-        "collocation": "a social issue",
-        "example": "Write your own sentence using “issue” and the collocation “a social issue”."
+        "word": "decline",
+        "meaning": "to decrease",
+        "collocation": "a gradual decline",
+        "example": "Write your own sentence using “decline” and the collocation “a gradual decline”."
       },
       {
-        "word": "resource",
-        "meaning": "a useful supply or asset",
-        "collocation": "natural resources",
-        "example": "Write your own sentence using “resource” and the collocation “natural resources”."
+        "word": "fluctuate",
+        "meaning": "to rise and fall",
+        "collocation": "prices fluctuate",
+        "example": "Write your own sentence using “fluctuate” and the collocation “prices fluctuate”."
       },
       {
-        "word": "accessible",
-        "meaning": "easy to reach, use or understand",
-        "collocation": "make education accessible",
-        "example": "Write your own sentence using “accessible” and the collocation “make education accessible”."
+        "word": "remain",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -4834,7 +4834,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Line graph",
-      "data": "A line graph shows participation in a reading club: 2019 24%, 2020 31%, 2021 29%, 2022 38%, 2023 46%.",
+      "data": "A line graph shows participation in a reading club: 2019 24%, 2020 31%, 2021 29%, 2022 38%, 2023 46%. The figures relate specifically to space exploration.",
       "prompt": "Summarise the main trends and compare key years.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -4844,8 +4844,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Discuss both views",
-      "prompt": "Some people think governments should invest more in public transport, while others prefer spending on roads. Discuss both views and give your opinion.",
+      "type": "Opinion",
+      "prompt": "To what extent do you agree or disagree that individuals, rather than governments, should take primary responsibility for improving space exploration?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -4855,48 +4855,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The lecturer explains that a city can reduce energy use through better insulation, efficient lighting and improved public transport. The largest savings may take several years to appear.",
+      "transcript": "A short information session about space exploration will take place on Monday at 10:45 in the library room. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Name one method of reducing city energy use.",
-          "answer": "Better insulation / efficient lighting / improved public transport"
+          "q": "Where will the information session take place?",
+          "answer": "library room"
         },
         {
-          "q": "When may the largest savings appear?",
-          "answer": "Over several years"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with space exploration?",
+        "Has space exploration changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to space exploration that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving space exploration?",
+        "How might space exploration develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "facilitate",
-        "meaning": "to make an action easier",
-        "collocation": "facilitate communication",
-        "example": "Write your own sentence using “facilitate” and the collocation “facilitate communication”."
+        "word": "substantial",
+        "meaning": "large in amount or degree",
+        "collocation": "a substantial rise",
+        "example": "Write your own sentence using “substantial” and the collocation “a substantial rise”."
       },
       {
-        "word": "detrimental",
-        "meaning": "causing harm or damage",
-        "collocation": "a detrimental effect",
-        "example": "Write your own sentence using “detrimental” and the collocation “a detrimental effect”."
+        "word": "marginal",
+        "meaning": "small or slight",
+        "collocation": "a marginal increase",
+        "example": "Write your own sentence using “marginal” and the collocation “a marginal increase”."
       },
       {
-        "word": "significant",
-        "meaning": "large or important enough to matter",
-        "collocation": "a significant increase",
-        "example": "Write your own sentence using “significant” and the collocation “a significant increase”."
+        "word": "stable",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -4932,7 +4932,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Bar chart",
-      "data": "A bar chart compares weekly visits to four facilities: library 420, sports centre 610, museum 280, community hall 350.",
+      "data": "A bar chart compares weekly visits to four facilities: library 420, sports centre 610, museum 280, community hall 350. The figures relate specifically to work-life balance.",
       "prompt": "Summarise the main features and make relevant comparisons.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -4943,7 +4943,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Advantages and disadvantages",
-      "prompt": "An increasing number of people use online services instead of visiting shops and offices. What are the advantages and disadvantages?",
+      "prompt": "What are the main advantages and disadvantages of recent changes in work-life balance?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -4953,48 +4953,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The workshop will begin at 9:15 on Thursday in the science building. Participants should register at the front desk and collect a blue folder. The afternoon session has been moved to Room 18.",
+      "transcript": "A short information session about work-life balance will take place on Tuesday at 11:15 in the main hall. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "What time does the workshop begin?",
-          "answer": "9:15"
+          "q": "Where will the information session take place?",
+          "answer": "main hall"
         },
         {
-          "q": "Which room is used for the afternoon session?",
-          "answer": "Room 18"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with work-life balance?",
+        "Has work-life balance changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to work-life balance that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving work-life balance?",
+        "How might work-life balance develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "fluctuate",
-        "meaning": "to rise and fall",
-        "collocation": "prices fluctuate",
-        "example": "Write your own sentence using “fluctuate” and the collocation “prices fluctuate”."
+        "word": "allocate",
+        "meaning": "to distribute for a purpose",
+        "collocation": "allocate resources",
+        "example": "Write your own sentence using “allocate” and the collocation “allocate resources”."
       },
       {
-        "word": "proportion",
-        "meaning": "a part or share of a whole",
-        "collocation": "a large proportion",
-        "example": "Write your own sentence using “proportion” and the collocation “a large proportion”."
+        "word": "consume",
+        "meaning": "to use a resource",
+        "collocation": "consume electricity",
+        "example": "Write your own sentence using “consume” and the collocation “consume electricity”."
       },
       {
-        "word": "whereas",
-        "meaning": "used to contrast two facts",
-        "collocation": "whereas the other group fell",
-        "example": "Write your own sentence using “whereas” and the collocation “whereas the other group fell”."
+        "word": "generate",
+        "meaning": "to produce",
+        "collocation": "generate electricity",
+        "example": "Write your own sentence using “generate” and the collocation “generate electricity”."
       }
     ]
   },
@@ -5030,7 +5030,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Pie charts",
-      "data": "Two pie charts compare household budgets in 2010 and 2025: housing 28%/36%, food 27%/19%, transport 15%/21%, other 30%/24%.",
+      "data": "Two pie charts compare household budgets in 2010 and 2025: housing 28%/36%, food 27%/19%, transport 15%/21%, other 30%/24%. The figures relate specifically to public investment.",
       "prompt": "Summarise the changes and compare the categories.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -5041,7 +5041,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Problems and solutions",
-      "prompt": "Many cities produce more household waste than their current systems can manage. What problems does this cause, and what solutions are possible?",
+      "prompt": "What problems can arise from changes in public investment, and what practical solutions could address them?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -5051,48 +5051,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The community meeting takes place at Greenfield Centre. Doors open at 6:30, and the presentation starts fifteen minutes later. Visitors can park behind the building, but spaces are limited.",
+      "transcript": "A short information session about public investment will take place on Wednesday at 12:45 in the science building. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where is the meeting?",
-          "answer": "Greenfield Centre"
+          "q": "Where will the information session take place?",
+          "answer": "science building"
         },
         {
-          "q": "When does the presentation start?",
-          "answer": "6:45"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with public investment?",
+        "Has public investment changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to public investment that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving public investment?",
+        "How might public investment develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "respectively",
-        "meaning": "in the same order mentioned",
-        "collocation": "20 and 30, respectively",
-        "example": "Write your own sentence using “respectively” and the collocation “20 and 30, respectively”."
+        "word": "contribute",
+        "meaning": "to help cause or achieve",
+        "collocation": "contribute to progress",
+        "example": "Write your own sentence using “contribute” and the collocation “contribute to progress”."
       },
       {
-        "word": "illustrate",
-        "meaning": "to explain by showing an example",
-        "collocation": "illustrate a trend",
-        "example": "Write your own sentence using “illustrate” and the collocation “illustrate a trend”."
+        "word": "influence",
+        "meaning": "to affect something",
+        "collocation": "influence behaviour",
+        "example": "Write your own sentence using “influence” and the collocation “influence behaviour”."
       },
       {
-        "word": "demonstrate",
-        "meaning": "to show clearly",
-        "collocation": "demonstrate a pattern",
-        "example": "Write your own sentence using “demonstrate” and the collocation “demonstrate a pattern”."
+        "word": "affect",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -5128,7 +5128,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Table",
-      "data": "A table shows average weekly study hours: Group A 12, Group B 16, Group C 14, Group D 9.",
+      "data": "A table shows average weekly study hours: Group A 12, Group B 16, Group C 14, Group D 9. The figures relate specifically to library services.",
       "prompt": "Select the key information and compare the groups.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -5139,7 +5139,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Two-part question",
-      "prompt": "More young adults are moving to large cities. Why is this happening, and what effects can it have on communities?",
+      "prompt": "Why has library services become increasingly important, and what effects might this have on society?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -5149,48 +5149,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The speaker compared three approaches: interviews, online questionnaires and direct observation. The online questionnaire collected the largest number of responses, while interviews provided the most detailed comments.",
+      "transcript": "A short information session about library services will take place on Thursday at 13:15 in the community centre. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Which method collected the most responses?",
-          "answer": "Online questionnaires"
+          "q": "Where will the information session take place?",
+          "answer": "community centre"
         },
         {
-          "q": "Which method provided the most detailed comments?",
-          "answer": "Interviews"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with library services?",
+        "Has library services changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to library services that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving library services?",
+        "How might library services develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "outweigh",
-        "meaning": "to be more important than",
-        "collocation": "benefits outweigh costs",
-        "example": "Write your own sentence using “outweigh” and the collocation “benefits outweigh costs”."
+        "word": "mitigate",
+        "meaning": "to make something less harmful",
+        "collocation": "mitigate the effects",
+        "example": "Write your own sentence using “mitigate” and the collocation “mitigate the effects”."
       },
       {
-        "word": "allocate",
-        "meaning": "to distribute for a purpose",
-        "collocation": "allocate resources",
-        "example": "Write your own sentence using “allocate” and the collocation “allocate resources”."
+        "word": "enhance",
+        "meaning": "to improve or increase",
+        "collocation": "enhance performance",
+        "example": "Write your own sentence using “enhance” and the collocation “enhance performance”."
       },
       {
-        "word": "consequence",
-        "meaning": "a result of an action",
-        "collocation": "a serious consequence",
-        "example": "Write your own sentence using “consequence” and the collocation “a serious consequence”."
+        "word": "undermine",
+        "meaning": "to weaken",
+        "collocation": "undermine confidence",
+        "example": "Write your own sentence using “undermine” and the collocation “undermine confidence”."
       }
     ]
   },
@@ -5226,7 +5226,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Process diagram",
-      "data": "A paper recycling process has five stages: used paper is collected, sorted, mixed with water, cleaned, and pressed into new sheets.",
+      "data": "A paper recycling process has five stages: used paper is collected, sorted, mixed with water, cleaned, and pressed into new sheets. The figures relate specifically to renewable materials.",
       "prompt": "Describe the process from collection to the finished product.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -5237,7 +5237,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Positive or negative development",
-      "prompt": "Working and studying remotely has become more common. Is this a positive or negative development?",
+      "prompt": "Some people see recent developments in renewable materials as positive, while others are concerned about them. Is this a positive or negative development?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -5247,48 +5247,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "From the main entrance, walk straight past reception and turn right at the stairs. The language laboratory is on the second floor, opposite the computer room.",
+      "transcript": "A short information session about renewable materials will take place on Friday at 14:45 in the north wing. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where should visitors turn?",
-          "answer": "Right at the stairs"
+          "q": "Where will the information session take place?",
+          "answer": "north wing"
         },
         {
-          "q": "What is opposite the computer room?",
-          "answer": "The language laboratory"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with renewable materials?",
+        "Has renewable materials changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to renewable materials that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving renewable materials?",
+        "How might renewable materials develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "address",
-        "meaning": "to deal with a problem",
-        "collocation": "address the issue",
-        "example": "Write your own sentence using “address” and the collocation “address the issue”."
+        "word": "implement",
+        "meaning": "to put a plan into action",
+        "collocation": "implement a policy",
+        "example": "Write your own sentence using “implement” and the collocation “implement a policy”."
       },
       {
-        "word": "resolve",
-        "meaning": "to solve a difficulty",
-        "collocation": "resolve a problem",
-        "example": "Write your own sentence using “resolve” and the collocation “resolve a problem”."
+        "word": "promote",
+        "meaning": "to encourage or support",
+        "collocation": "promote healthy habits",
+        "example": "Write your own sentence using “promote” and the collocation “promote healthy habits”."
       },
       {
-        "word": "sequence",
-        "meaning": "the order of events",
-        "collocation": "a sequence of stages",
-        "example": "Write your own sentence using “sequence” and the collocation “a sequence of stages”."
+        "word": "restrict",
+        "meaning": "to limit",
+        "collocation": "restrict access",
+        "example": "Write your own sentence using “restrict” and the collocation “restrict access”."
       }
     ]
   },
@@ -5324,7 +5324,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Maps",
-      "data": "In 2000, a town square contained a car park, a small shop and a narrow footpath. By 2025, the car park had become a garden, the shop had expanded, and a cycle path had been added.",
+      "data": "In 2000, a town square contained a car park, a small shop and a narrow footpath. By 2025, the car park had become a garden, the shop had expanded, and a cycle path had been added. The figures relate specifically to tourism management.",
       "prompt": "Summarise the main changes and compare the two maps.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -5334,8 +5334,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Opinion",
-      "prompt": "Some people believe that schools should teach practical life skills in addition to academic subjects. To what extent do you agree or disagree?",
+      "type": "Discuss both views",
+      "prompt": "Some people argue that tourism management should receive greater public investment, while others believe funding should be directed elsewhere. Discuss both views and give your opinion.",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -5345,48 +5345,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The lecturer explains that a city can reduce energy use through better insulation, efficient lighting and improved public transport. The largest savings may take several years to appear.",
+      "transcript": "A short information session about tourism management will take place on Saturday at 15:15 in the library room. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Name one method of reducing city energy use.",
-          "answer": "Better insulation / efficient lighting / improved public transport"
+          "q": "Where will the information session take place?",
+          "answer": "library room"
         },
         {
-          "q": "When may the largest savings appear?",
-          "answer": "Over several years"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with tourism management?",
+        "Has tourism management changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to tourism management that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving tourism management?",
+        "How might tourism management develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "subsequent",
-        "meaning": "happening afterwards",
-        "collocation": "subsequent changes",
-        "example": "Write your own sentence using “subsequent” and the collocation “subsequent changes”."
+        "word": "policy",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "transform",
-        "meaning": "to change significantly",
-        "collocation": "transform an area",
-        "example": "Write your own sentence using “transform” and the collocation “transform an area”."
+        "word": "investment",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "residential",
-        "meaning": "used for people to live in",
-        "collocation": "residential buildings",
-        "example": "Write your own sentence using “residential” and the collocation “residential buildings”."
+        "word": "expenditure",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -5422,7 +5422,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Mixed charts",
-      "data": "A bar chart shows annual visitors to three centres in 2020 and 2025 (A 30/42 thousand; B 45/40 thousand; C 20/35 thousand). A pie chart shows 2025 purposes: study 40%, leisure 35%, research 25%.",
+      "data": "A bar chart shows annual visitors to three centres in 2020 and 2025 (A 30/42 thousand; B 45/40 thousand; C 20/35 thousand). A pie chart shows 2025 purposes: study 40%, leisure 35%, research 25%. The figures relate specifically to biodiversity.",
       "prompt": "Summarise the information and highlight key comparisons.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -5432,8 +5432,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Discuss both views",
-      "prompt": "Some people think governments should invest more in public transport, while others prefer spending on roads. Discuss both views and give your opinion.",
+      "type": "Opinion",
+      "prompt": "To what extent do you agree or disagree that individuals, rather than governments, should take primary responsibility for improving biodiversity?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -5443,48 +5443,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The workshop will begin at 9:15 on Thursday in the science building. Participants should register at the front desk and collect a blue folder. The afternoon session has been moved to Room 18.",
+      "transcript": "A short information session about biodiversity will take place on Sunday at 16:45 in the main hall. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "What time does the workshop begin?",
-          "answer": "9:15"
+          "q": "Where will the information session take place?",
+          "answer": "main hall"
         },
         {
-          "q": "Which room is used for the afternoon session?",
-          "answer": "Room 18"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with biodiversity?",
+        "Has biodiversity changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to biodiversity that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving biodiversity?",
+        "How might biodiversity develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "evidence",
-        "meaning": "information supporting a claim",
-        "collocation": "provide evidence",
-        "example": "Write your own sentence using “evidence” and the collocation “provide evidence”."
+        "word": "infrastructure",
+        "meaning": "basic systems and facilities",
+        "collocation": "transport infrastructure",
+        "example": "Write your own sentence using “infrastructure” and the collocation “transport infrastructure”."
       },
       {
-        "word": "perspective",
-        "meaning": "a way of thinking about something",
-        "collocation": "consider another perspective",
-        "example": "Write your own sentence using “perspective” and the collocation “consider another perspective”."
+        "word": "employment",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "contrast",
-        "meaning": "a clear difference",
-        "collocation": "in contrast to",
-        "example": "Write your own sentence using “contrast” and the collocation “in contrast to”."
+        "word": "population",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -5520,7 +5520,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Line graph",
-      "data": "A line graph shows participation in a reading club: 2019 24%, 2020 31%, 2021 29%, 2022 38%, 2023 46%.",
+      "data": "A line graph shows participation in a reading club: 2019 24%, 2020 31%, 2021 29%, 2022 38%, 2023 46%. The figures relate specifically to digital privacy.",
       "prompt": "Summarise the main trends and compare key years.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -5531,7 +5531,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Advantages and disadvantages",
-      "prompt": "An increasing number of people use online services instead of visiting shops and offices. What are the advantages and disadvantages?",
+      "prompt": "What are the main advantages and disadvantages of recent changes in digital privacy?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -5541,48 +5541,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The community meeting takes place at Greenfield Centre. Doors open at 6:30, and the presentation starts fifteen minutes later. Visitors can park behind the building, but spaces are limited.",
+      "transcript": "A short information session about digital privacy will take place on Monday at 9:15 in the science building. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where is the meeting?",
-          "answer": "Greenfield Centre"
+          "q": "Where will the information session take place?",
+          "answer": "science building"
         },
         {
-          "q": "When does the presentation start?",
-          "answer": "6:45"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with digital privacy?",
+        "Has digital privacy changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to digital privacy that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving digital privacy?",
+        "How might digital privacy develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "approach",
-        "meaning": "a way of doing something",
-        "collocation": "a practical approach",
-        "example": "Write your own sentence using “approach” and the collocation “a practical approach”."
+        "word": "urbanisation",
+        "meaning": "growth of towns and cities",
+        "collocation": "rapid urbanisation",
+        "example": "Write your own sentence using “urbanisation” and the collocation “rapid urbanisation”."
       },
       {
-        "word": "efficient",
-        "meaning": "working well without waste",
-        "collocation": "an efficient system",
-        "example": "Write your own sentence using “efficient” and the collocation “an efficient system”."
+        "word": "migration",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "consume",
-        "meaning": "to use a resource",
-        "collocation": "consume electricity",
-        "example": "Write your own sentence using “consume” and the collocation “consume electricity”."
+        "word": "access",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -5618,7 +5618,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Bar chart",
-      "data": "A bar chart compares weekly visits to four facilities: library 420, sports centre 610, museum 280, community hall 350.",
+      "data": "A bar chart compares weekly visits to four facilities: library 420, sports centre 610, museum 280, community hall 350. The figures relate specifically to higher education.",
       "prompt": "Summarise the main features and make relevant comparisons.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -5629,7 +5629,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Problems and solutions",
-      "prompt": "Many cities produce more household waste than their current systems can manage. What problems does this cause, and what solutions are possible?",
+      "prompt": "What problems can arise from changes in higher education, and what practical solutions could address them?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -5639,48 +5639,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The speaker compared three approaches: interviews, online questionnaires and direct observation. The online questionnaire collected the largest number of responses, while interviews provided the most detailed comments.",
+      "transcript": "A short information session about higher education will take place on Tuesday at 10:45 in the community centre. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Which method collected the most responses?",
-          "answer": "Online questionnaires"
+          "q": "Where will the information session take place?",
+          "answer": "community centre"
         },
         {
-          "q": "Which method provided the most detailed comments?",
-          "answer": "Interviews"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with higher education?",
+        "Has higher education changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to higher education that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving higher education?",
+        "How might higher education develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "obtain",
-        "meaning": "to get something",
-        "collocation": "obtain information",
-        "example": "Write your own sentence using “obtain” and the collocation “obtain information”."
+        "word": "conservation",
+        "meaning": "protection of nature or resources",
+        "collocation": "wildlife conservation",
+        "example": "Write your own sentence using “conservation” and the collocation “wildlife conservation”."
       },
       {
-        "word": "maintain",
-        "meaning": "to keep at the same level",
-        "collocation": "maintain quality",
-        "example": "Write your own sentence using “maintain” and the collocation “maintain quality”."
+        "word": "consumption",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "decline",
-        "meaning": "to decrease",
-        "collocation": "a gradual decline",
-        "example": "Write your own sentence using “decline” and the collocation “a gradual decline”."
+        "word": "pollution",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -5716,7 +5716,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Pie charts",
-      "data": "Two pie charts compare household budgets in 2010 and 2025: housing 28%/36%, food 27%/19%, transport 15%/21%, other 30%/24%.",
+      "data": "Two pie charts compare household budgets in 2010 and 2025: housing 28%/36%, food 27%/19%, transport 15%/21%, other 30%/24%. The figures relate specifically to sports participation.",
       "prompt": "Summarise the changes and compare the categories.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -5727,7 +5727,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Two-part question",
-      "prompt": "More young adults are moving to large cities. Why is this happening, and what effects can it have on communities?",
+      "prompt": "Why has sports participation become increasingly important, and what effects might this have on society?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -5737,48 +5737,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "From the main entrance, walk straight past reception and turn right at the stairs. The language laboratory is on the second floor, opposite the computer room.",
+      "transcript": "A short information session about sports participation will take place on Wednesday at 11:15 in the north wing. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where should visitors turn?",
-          "answer": "Right at the stairs"
+          "q": "Where will the information session take place?",
+          "answer": "north wing"
         },
         {
-          "q": "What is opposite the computer room?",
-          "answer": "The language laboratory"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with sports participation?",
+        "Has sports participation changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to sports participation that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving sports participation?",
+        "How might sports participation develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "dramatic",
-        "meaning": "sudden or very noticeable",
-        "collocation": "a dramatic change",
-        "example": "Write your own sentence using “dramatic” and the collocation “a dramatic change”."
+        "word": "innovation",
+        "meaning": "a new idea or method",
+        "collocation": "technological innovation",
+        "example": "Write your own sentence using “innovation” and the collocation “technological innovation”."
       },
       {
-        "word": "approximately",
-        "meaning": "close to an exact amount",
-        "collocation": "approximately 40 percent",
-        "example": "Write your own sentence using “approximately” and the collocation “approximately 40 percent”."
+        "word": "technology",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "relevant",
-        "meaning": "closely connected to the topic",
-        "collocation": "relevant information",
-        "example": "Write your own sentence using “relevant” and the collocation “relevant information”."
+        "word": "communication",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -5814,7 +5814,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Table",
-      "data": "A table shows average weekly study hours: Group A 12, Group B 16, Group C 14, Group D 9.",
+      "data": "A table shows average weekly study hours: Group A 12, Group B 16, Group C 14, Group D 9. The figures relate specifically to preventive health.",
       "prompt": "Select the key information and compare the groups.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -5825,7 +5825,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Positive or negative development",
-      "prompt": "Working and studying remotely has become more common. Is this a positive or negative development?",
+      "prompt": "Some people see recent developments in preventive health as positive, while others are concerned about them. Is this a positive or negative development?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -5835,48 +5835,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The lecturer explains that a city can reduce energy use through better insulation, efficient lighting and improved public transport. The largest savings may take several years to appear.",
+      "transcript": "A short information session about preventive health will take place on Thursday at 12:45 in the library room. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Name one method of reducing city energy use.",
-          "answer": "Better insulation / efficient lighting / improved public transport"
+          "q": "Where will the information session take place?",
+          "answer": "library room"
         },
         {
-          "q": "When may the largest savings appear?",
-          "answer": "Over several years"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with preventive health?",
+        "Has preventive health changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to preventive health that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving preventive health?",
+        "How might preventive health develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "precise",
-        "meaning": "exact and accurate",
-        "collocation": "precise measurements",
-        "example": "Write your own sentence using “precise” and the collocation “precise measurements”."
+        "word": "education",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "interpret",
-        "meaning": "to explain the meaning of",
-        "collocation": "interpret the results",
-        "example": "Write your own sentence using “interpret” and the collocation “interpret the results”."
+        "word": "awareness",
+        "meaning": "knowledge or understanding",
+        "collocation": "raise awareness",
+        "example": "Write your own sentence using “awareness” and the collocation “raise awareness”."
       },
       {
-        "word": "adapt",
-        "meaning": "to change to suit a situation",
-        "collocation": "adapt to change",
-        "example": "Write your own sentence using “adapt” and the collocation “adapt to change”."
+        "word": "development",
+        "meaning": "growth or change over time",
+        "collocation": "economic development",
+        "example": "Write your own sentence using “development” and the collocation “economic development”."
       }
     ]
   },
@@ -5912,7 +5912,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Process diagram",
-      "data": "A paper recycling process has five stages: used paper is collected, sorted, mixed with water, cleaned, and pressed into new sheets.",
+      "data": "A paper recycling process has five stages: used paper is collected, sorted, mixed with water, cleaned, and pressed into new sheets. The figures relate specifically to housing affordability.",
       "prompt": "Describe the process from collection to the finished product.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -5922,8 +5922,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Opinion",
-      "prompt": "Some people believe that schools should teach practical life skills in addition to academic subjects. To what extent do you agree or disagree?",
+      "type": "Discuss both views",
+      "prompt": "Some people argue that housing affordability should receive greater public investment, while others believe funding should be directed elsewhere. Discuss both views and give your opinion.",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -5933,31 +5933,37 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The workshop will begin at 9:15 on Thursday in the science building. Participants should register at the front desk and collect a blue folder. The afternoon session has been moved to Room 18.",
+      "transcript": "A short information session about housing affordability will take place on Friday at 13:15 in the main hall. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "What time does the workshop begin?",
-          "answer": "9:15"
+          "q": "Where will the information session take place?",
+          "answer": "main hall"
         },
         {
-          "q": "Which room is used for the afternoon session?",
-          "answer": "Room 18"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with housing affordability?",
+        "Has housing affordability changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to housing affordability that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving housing affordability?",
+        "How might housing affordability develop over the next twenty years?"
       ]
     },
     "vocabulary": [
+      {
+        "word": "inequality",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
+      },
       {
         "word": "opportunity",
         "meaning": "a chance to do something",
@@ -5965,16 +5971,10 @@ window.IELTS_COURSE = [
         "example": "Write your own sentence using “opportunity” and the collocation “equal opportunity”."
       },
       {
-        "word": "affordable",
-        "meaning": "not too expensive",
-        "collocation": "affordable housing",
-        "example": "Write your own sentence using “affordable” and the collocation “affordable housing”."
-      },
-      {
-        "word": "sustainable",
-        "meaning": "able to continue long term",
-        "collocation": "sustainable development",
-        "example": "Write your own sentence using “sustainable” and the collocation “sustainable development”."
+        "word": "accessibility",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -6010,7 +6010,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Maps",
-      "data": "In 2000, a town square contained a car park, a small shop and a narrow footpath. By 2025, the car park had become a garden, the shop had expanded, and a cycle path had been added.",
+      "data": "In 2000, a town square contained a car park, a small shop and a narrow footpath. By 2025, the car park had become a garden, the shop had expanded, and a cycle path had been added. The figures relate specifically to local markets.",
       "prompt": "Summarise the main changes and compare the two maps.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -6020,8 +6020,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Discuss both views",
-      "prompt": "Some people think governments should invest more in public transport, while others prefer spending on roads. Discuss both views and give your opinion.",
+      "type": "Opinion",
+      "prompt": "To what extent do you agree or disagree that individuals, rather than governments, should take primary responsibility for improving local markets?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -6031,48 +6031,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The community meeting takes place at Greenfield Centre. Doors open at 6:30, and the presentation starts fifteen minutes later. Visitors can park behind the building, but spaces are limited.",
+      "transcript": "A short information session about local markets will take place on Saturday at 14:45 in the science building. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where is the meeting?",
-          "answer": "Greenfield Centre"
+          "q": "Where will the information session take place?",
+          "answer": "science building"
         },
         {
-          "q": "When does the presentation start?",
-          "answer": "6:45"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with local markets?",
+        "Has local markets changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to local markets that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving local markets?",
+        "How might local markets develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "beneficial",
-        "meaning": "having a positive effect",
-        "collocation": "beneficial outcomes",
-        "example": "Write your own sentence using “beneficial” and the collocation “beneficial outcomes”."
+        "word": "significantly",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "harmful",
-        "meaning": "causing damage",
-        "collocation": "harmful effects",
-        "example": "Write your own sentence using “harmful” and the collocation “harmful effects”."
+        "word": "comparatively",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "priority",
-        "meaning": "something more important than others",
-        "collocation": "a top priority",
-        "example": "Write your own sentence using “priority” and the collocation “a top priority”."
+        "word": "proportionately",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -6108,7 +6108,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Mixed charts",
-      "data": "A bar chart shows annual visitors to three centres in 2020 and 2025 (A 30/42 thousand; B 45/40 thousand; C 20/35 thousand). A pie chart shows 2025 purposes: study 40%, leisure 35%, research 25%.",
+      "data": "A bar chart shows annual visitors to three centres in 2020 and 2025 (A 30/42 thousand; B 45/40 thousand; C 20/35 thousand). A pie chart shows 2025 purposes: study 40%, leisure 35%, research 25%. The figures relate specifically to transport networks.",
       "prompt": "Summarise the information and highlight key comparisons.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -6119,7 +6119,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Advantages and disadvantages",
-      "prompt": "An increasing number of people use online services instead of visiting shops and offices. What are the advantages and disadvantages?",
+      "prompt": "What are the main advantages and disadvantages of recent changes in transport networks?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -6129,48 +6129,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The speaker compared three approaches: interviews, online questionnaires and direct observation. The online questionnaire collected the largest number of responses, while interviews provided the most detailed comments.",
+      "transcript": "A short information session about transport networks will take place on Sunday at 15:15 in the community centre. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Which method collected the most responses?",
-          "answer": "Online questionnaires"
+          "q": "Where will the information session take place?",
+          "answer": "community centre"
         },
         {
-          "q": "Which method provided the most detailed comments?",
-          "answer": "Interviews"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with transport networks?",
+        "Has transport networks changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to transport networks that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving transport networks?",
+        "How might transport networks develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "outcome",
-        "meaning": "the result of an action",
-        "collocation": "a positive outcome",
-        "example": "Write your own sentence using “outcome” and the collocation “a positive outcome”."
+        "word": "review",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "persuade",
-        "meaning": "to make someone agree",
-        "collocation": "persuade the audience",
-        "example": "Write your own sentence using “persuade” and the collocation “persuade the audience”."
+        "word": "assess",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "acknowledge",
-        "meaning": "to accept or recognise",
-        "collocation": "acknowledge a concern",
-        "example": "Write your own sentence using “acknowledge” and the collocation “acknowledge a concern”."
+        "word": "improve",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -6206,7 +6206,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Line graph",
-      "data": "A line graph shows participation in a reading club: 2019 24%, 2020 31%, 2021 29%, 2022 38%, 2023 46%.",
+      "data": "A line graph shows participation in a reading club: 2019 24%, 2020 31%, 2021 29%, 2022 38%, 2023 46%. The figures relate specifically to workplace skills.",
       "prompt": "Summarise the main trends and compare key years.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -6217,7 +6217,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Problems and solutions",
-      "prompt": "Many cities produce more household waste than their current systems can manage. What problems does this cause, and what solutions are possible?",
+      "prompt": "What problems can arise from changes in workplace skills, and what practical solutions could address them?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -6227,48 +6227,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "From the main entrance, walk straight past reception and turn right at the stairs. The language laboratory is on the second floor, opposite the computer room.",
+      "transcript": "A short information session about workplace skills will take place on Monday at 16:45 in the north wing. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where should visitors turn?",
-          "answer": "Right at the stairs"
+          "q": "Where will the information session take place?",
+          "answer": "north wing"
         },
         {
-          "q": "What is opposite the computer room?",
-          "answer": "The language laboratory"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with workplace skills?",
+        "Has workplace skills changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to workplace skills that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving workplace skills?",
+        "How might workplace skills develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "implication",
-        "meaning": "a possible effect or meaning",
-        "collocation": "long-term implications",
-        "example": "Write your own sentence using “implication” and the collocation “long-term implications”."
+        "word": "accuracy",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "measure",
-        "meaning": "an action taken to achieve a goal",
-        "collocation": "introduce a measure",
-        "example": "Write your own sentence using “measure” and the collocation “introduce a measure”."
+        "word": "coherence",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "prevent",
-        "meaning": "to stop something happening",
-        "collocation": "prevent pollution",
-        "example": "Write your own sentence using “prevent” and the collocation “prevent pollution”."
+        "word": "development",
+        "meaning": "growth or change over time",
+        "collocation": "economic development",
+        "example": "Write your own sentence using “development” and the collocation “economic development”."
       }
     ]
   },
@@ -6304,7 +6304,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Bar chart",
-      "data": "A bar chart compares weekly visits to four facilities: library 420, sports centre 610, museum 280, community hall 350.",
+      "data": "A bar chart compares weekly visits to four facilities: library 420, sports centre 610, museum 280, community hall 350. The figures relate specifically to food waste.",
       "prompt": "Summarise the main features and make relevant comparisons.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -6315,7 +6315,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Two-part question",
-      "prompt": "More young adults are moving to large cities. Why is this happening, and what effects can it have on communities?",
+      "prompt": "Why has food waste become increasingly important, and what effects might this have on society?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -6325,48 +6325,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The lecturer explains that a city can reduce energy use through better insulation, efficient lighting and improved public transport. The largest savings may take several years to appear.",
+      "transcript": "A short information session about food waste will take place on Tuesday at 9:15 in the library room. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Name one method of reducing city energy use.",
-          "answer": "Better insulation / efficient lighting / improved public transport"
+          "q": "Where will the information session take place?",
+          "answer": "library room"
         },
         {
-          "q": "When may the largest savings appear?",
-          "answer": "Over several years"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with food waste?",
+        "Has food waste changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to food waste that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving food waste?",
+        "How might food waste develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "reveal",
-        "meaning": "to make something known",
-        "collocation": "the results reveal",
-        "example": "Write your own sentence using “reveal” and the collocation “the results reveal”."
+        "word": "strategy",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "reliable",
-        "meaning": "able to be trusted",
-        "collocation": "reliable information",
-        "example": "Write your own sentence using “reliable” and the collocation “reliable information”."
+        "word": "evidence",
+        "meaning": "information supporting a claim",
+        "collocation": "provide evidence",
+        "example": "Write your own sentence using “evidence” and the collocation “provide evidence”."
       },
       {
-        "word": "widespread",
-        "meaning": "existing in many places",
-        "collocation": "widespread use",
-        "example": "Write your own sentence using “widespread” and the collocation “widespread use”."
+        "word": "explanation",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -6402,7 +6402,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Pie charts",
-      "data": "Two pie charts compare household budgets in 2010 and 2025: housing 28%/36%, food 27%/19%, transport 15%/21%, other 30%/24%.",
+      "data": "Two pie charts compare household budgets in 2010 and 2025: housing 28%/36%, food 27%/19%, transport 15%/21%, other 30%/24%. The figures relate specifically to language preservation.",
       "prompt": "Summarise the changes and compare the categories.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -6413,7 +6413,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Positive or negative development",
-      "prompt": "Working and studying remotely has become more common. Is this a positive or negative development?",
+      "prompt": "Some people see recent developments in language preservation as positive, while others are concerned about them. Is this a positive or negative development?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -6423,48 +6423,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The workshop will begin at 9:15 on Thursday in the science building. Participants should register at the front desk and collect a blue folder. The afternoon session has been moved to Room 18.",
+      "transcript": "A short information session about language preservation will take place on Wednesday at 10:45 in the main hall. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "What time does the workshop begin?",
-          "answer": "9:15"
+          "q": "Where will the information session take place?",
+          "answer": "main hall"
         },
         {
-          "q": "Which room is used for the afternoon session?",
-          "answer": "Room 18"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with language preservation?",
+        "Has language preservation changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to language preservation that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving language preservation?",
+        "How might language preservation develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "nevertheless",
-        "meaning": "despite what was just said",
-        "collocation": "nevertheless, it continued",
-        "example": "Write your own sentence using “nevertheless” and the collocation “nevertheless, it continued”."
+        "word": "consistent",
+        "meaning": "happening in the same reliable way over time",
+        "collocation": "consistent performance",
+        "example": "Write your own sentence using consistent performance."
       },
       {
-        "word": "consequently",
-        "meaning": "as a result",
-        "collocation": "consequently, costs fell",
-        "example": "Write your own sentence using “consequently” and the collocation “consequently, costs fell”."
+        "word": "confident",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "coherent",
-        "meaning": "logical and well organised",
-        "collocation": "a coherent argument",
-        "example": "Write your own sentence using “coherent” and the collocation “a coherent argument”."
+        "word": "precise",
+        "meaning": "exact and accurate",
+        "collocation": "precise measurements",
+        "example": "Write your own sentence using “precise” and the collocation “precise measurements”."
       }
     ]
   },
@@ -6500,7 +6500,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Table",
-      "data": "A table shows average weekly study hours: Group A 12, Group B 16, Group C 14, Group D 9.",
+      "data": "A table shows average weekly study hours: Group A 12, Group B 16, Group C 14, Group D 9. The figures relate specifically to research ethics.",
       "prompt": "Select the key information and compare the groups.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -6510,8 +6510,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Opinion",
-      "prompt": "Some people believe that schools should teach practical life skills in addition to academic subjects. To what extent do you agree or disagree?",
+      "type": "Discuss both views",
+      "prompt": "Some people argue that research ethics should receive greater public investment, while others believe funding should be directed elsewhere. Discuss both views and give your opinion.",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -6521,48 +6521,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The community meeting takes place at Greenfield Centre. Doors open at 6:30, and the presentation starts fifteen minutes later. Visitors can park behind the building, but spaces are limited.",
+      "transcript": "A short information session about research ethics will take place on Thursday at 11:15 in the science building. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where is the meeting?",
-          "answer": "Greenfield Centre"
+          "q": "Where will the information session take place?",
+          "answer": "science building"
         },
         {
-          "q": "When does the presentation start?",
-          "answer": "6:45"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with research ethics?",
+        "Has research ethics changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to research ethics that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving research ethics?",
+        "How might research ethics develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "adequate",
-        "meaning": "enough for a purpose",
-        "collocation": "adequate preparation",
-        "example": "Write your own sentence using “adequate” and the collocation “adequate preparation”."
+        "word": "prioritise",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "substantial",
-        "meaning": "large in amount or degree",
-        "collocation": "a substantial rise",
-        "example": "Write your own sentence using “substantial” and the collocation “a substantial rise”."
+        "word": "refine",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "marginal",
-        "meaning": "small or slight",
-        "collocation": "a marginal increase",
-        "example": "Write your own sentence using “marginal” and the collocation “a marginal increase”."
+        "word": "demonstrate",
+        "meaning": "to show clearly",
+        "collocation": "demonstrate a pattern",
+        "example": "Write your own sentence using “demonstrate” and the collocation “demonstrate a pattern”."
       }
     ]
   },
@@ -6598,7 +6598,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Process diagram",
-      "data": "A paper recycling process has five stages: used paper is collected, sorted, mixed with water, cleaned, and pressed into new sheets.",
+      "data": "A paper recycling process has five stages: used paper is collected, sorted, mixed with water, cleaned, and pressed into new sheets. The figures relate specifically to technology access.",
       "prompt": "Describe the process from collection to the finished product.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -6608,8 +6608,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Discuss both views",
-      "prompt": "Some people think governments should invest more in public transport, while others prefer spending on roads. Discuss both views and give your opinion.",
+      "type": "Opinion",
+      "prompt": "To what extent do you agree or disagree that individuals, rather than governments, should take primary responsibility for improving technology access?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -6619,48 +6619,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The speaker compared three approaches: interviews, online questionnaires and direct observation. The online questionnaire collected the largest number of responses, while interviews provided the most detailed comments.",
+      "transcript": "A short information session about technology access will take place on Friday at 12:45 in the community centre. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Which method collected the most responses?",
-          "answer": "Online questionnaires"
+          "q": "Where will the information session take place?",
+          "answer": "community centre"
         },
         {
-          "q": "Which method provided the most detailed comments?",
-          "answer": "Interviews"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with technology access?",
+        "Has technology access changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to technology access that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving technology access?",
+        "How might technology access develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "generate",
-        "meaning": "to produce",
-        "collocation": "generate electricity",
-        "example": "Write your own sentence using “generate” and the collocation “generate electricity”."
+        "word": "maintain",
+        "meaning": "to keep at the same level",
+        "collocation": "maintain quality",
+        "example": "Write your own sentence using “maintain” and the collocation “maintain quality”."
       },
       {
-        "word": "influence",
-        "meaning": "to affect something",
-        "collocation": "influence behaviour",
-        "example": "Write your own sentence using “influence” and the collocation “influence behaviour”."
+        "word": "consolidate",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "mitigate",
-        "meaning": "to make something less harmful",
-        "collocation": "mitigate the effects",
-        "example": "Write your own sentence using “mitigate” and the collocation “mitigate the effects”."
+        "word": "prepare",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       }
     ]
   },
@@ -6696,7 +6696,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Maps",
-      "data": "In 2000, a town square contained a car park, a small shop and a narrow footpath. By 2025, the car park had become a garden, the shop had expanded, and a cycle path had been added.",
+      "data": "In 2000, a town square contained a car park, a small shop and a narrow footpath. By 2025, the car park had become a garden, the shop had expanded, and a cycle path had been added. The figures relate specifically to future cities.",
       "prompt": "Summarise the main changes and compare the two maps.",
       "checklist": [
         "Paraphrase the task in one sentence.",
@@ -6707,7 +6707,7 @@ window.IELTS_COURSE = [
     },
     "task2": {
       "type": "Advantages and disadvantages",
-      "prompt": "An increasing number of people use online services instead of visiting shops and offices. What are the advantages and disadvantages?",
+      "prompt": "What are the main advantages and disadvantages of recent changes in future cities?",
       "plan": "Spend 5 minutes planning. Introduction: paraphrase and answer clearly. Body paragraph 1: one main idea, explanation and example. Body paragraph 2: another developed idea or opposing view. Conclusion: summarise your answer without adding a new idea.",
       "checklist": [
         "Answer every part of the question.",
@@ -6717,48 +6717,48 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "From the main entrance, walk straight past reception and turn right at the stairs. The language laboratory is on the second floor, opposite the computer room.",
+      "transcript": "A short information session about future cities will take place on Saturday at 13:15 in the north wing. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "Where should visitors turn?",
-          "answer": "Right at the stairs"
+          "q": "Where will the information session take place?",
+          "answer": "north wing"
         },
         {
-          "q": "What is opposite the computer room?",
-          "answer": "The language laboratory"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer from what you hear, then reveal the transcript to check. This is a text-based listening drill, not an official audio test."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with future cities?",
+        "Has future cities changed in your area in recent years?"
       ],
-      "part2": "Describe a place in your area that you think is useful to the community. Say where it is, what people do there, how often you visit it, and explain why it is important.",
+      "part2": "Describe a change related to future cities that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving future cities?",
+        "How might future cities develop over the next twenty years?"
       ]
     },
     "vocabulary": [
       {
-        "word": "enhance",
-        "meaning": "to improve or increase",
-        "collocation": "enhance performance",
-        "example": "Write your own sentence using “enhance” and the collocation “enhance performance”."
+        "word": "assess",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "undermine",
-        "meaning": "to weaken",
-        "collocation": "undermine confidence",
-        "example": "Write your own sentence using “undermine” and the collocation “undermine confidence”."
+        "word": "progress",
+        "meaning": "Review the precise meaning and word form before using it.",
+        "collocation": "Create a natural collocation from the lesson reading.",
+        "example": "Write an original IELTS-style sentence using this word."
       },
       {
-        "word": "implement",
-        "meaning": "to put a plan into action",
-        "collocation": "implement a policy",
-        "example": "Write your own sentence using “implement” and the collocation “implement a policy”."
+        "word": "readiness",
+        "meaning": "the state of being prepared",
+        "collocation": "exam readiness",
+        "example": "Write your own sentence using exam readiness."
       }
     ]
   },
@@ -6794,7 +6794,7 @@ window.IELTS_COURSE = [
     },
     "task1": {
       "type": "Your weakest visual type",
-      "data": "Choose one of the line graphs, bar charts, pie charts, tables, maps or processes from earlier days. Recreate the task without looking at your previous answer.",
+      "data": "Choose one of the line graphs, bar charts, pie charts, tables, maps or processes from earlier days. Recreate the task without looking at your previous answer. The figures relate specifically to public volunteering.",
       "prompt": "Write a final report in 20 minutes. Compare it with your earlier version and identify three improvements.",
       "checklist": [
         "Clear paraphrased introduction.",
@@ -6804,8 +6804,8 @@ window.IELTS_COURSE = [
       ]
     },
     "task2": {
-      "type": "Final timed essay",
-      "prompt": "Some people believe that governments should prioritise long-term environmental projects, while others think immediate social problems deserve more attention. Discuss both views and give your opinion.",
+      "type": "Problems and solutions",
+      "prompt": "What problems can arise from changes in public volunteering, and what practical solutions could address them?",
       "plan": "Plan for 5 minutes, write for 30–32 minutes, then proofread. Make your position clear and develop both sides fairly.",
       "checklist": [
         "Address both views and give your own opinion.",
@@ -6815,28 +6815,28 @@ window.IELTS_COURSE = [
       ]
     },
     "listening": {
-      "transcript": "The final review meeting will be held on Tuesday at 3:20 in the central library. Participants should bring their score records and one example of work they want feedback on. The summary report will be emailed by Friday afternoon.",
+      "transcript": "A short information session about public volunteering will take place on Sunday at 14:45 in the library room. Participants should register at the entrance and bring a notebook. The organiser said that further details would be sent by email the following day.",
       "questions": [
         {
-          "q": "When is the review meeting?",
-          "answer": "Tuesday at 3:20"
+          "q": "Where will the information session take place?",
+          "answer": "library room"
         },
         {
-          "q": "What should participants bring?",
-          "answer": "Their score records and one example of work"
+          "q": "How will participants receive further details?",
+          "answer": "By email"
         }
       ],
       "instruction": "Hide the transcript first. Ask someone to read it aloud once or use text-to-speech, answer, then reveal and check."
     },
     "speaking": {
       "part1": [
-        "What do you usually do to relax after studying?",
-        "Do you prefer learning alone or with other people? Why?"
+        "How familiar are you with public volunteering?",
+        "Has public volunteering changed in your area in recent years?"
       ],
-      "part2": "Describe an important goal you have worked towards. Say what the goal is, when you started, what steps you took, and explain what you learned from the experience.",
+      "part2": "Describe a change related to public volunteering that you have noticed. Say what changed, when it happened, who was affected, and explain whether you think the change was beneficial.",
       "part3": [
-        "How can local communities encourage people to use public facilities?",
-        "Should governments spend more money on local services? Why?"
+        "What role should local authorities play in improving public volunteering?",
+        "How might public volunteering develop over the next twenty years?"
       ]
     },
     "vocabulary": [
